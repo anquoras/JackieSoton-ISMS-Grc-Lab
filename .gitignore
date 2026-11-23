@@ -1,0 +1,11 @@
+# Local-only notes holding real tenant/subscription GUIDs, IPs, etc.
+env.local.md
+*.local.md
+.env
+
+# Local-only working files, never pushed to GitHub.
+CLAUDE.md
+RULES.md
+Project_Plan.md
+Activities_Tracking.md
+JackieSoton Logistics Ltd Security Lab and ISMS Portfolio Restructured Plan.md
