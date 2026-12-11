@@ -218,6 +218,8 @@ Evidence to export and store under the evidence folder or in the control-test re
 - The risky-users and risk-detections reports for the observation window, sanitised.
 - A screenshot of the report-only impact for CA06 and CA07 in the sign-in logs.
 
+As built, this evidence is committed as [risk-policies-asbuilt-SANITISED.json](../../evidence/risk-policies-asbuilt-SANITISED.json) and [risk-detections-SANITISED.json](../../evidence/risk-detections-SANITISED.json), with the screenshots under images/: [Login_using_credentials_in_Tor_browser.png](../../images/Login_using_credentials_in_Tor_browser.png), [Ca07_Applied_evidence_for_tor_sign-in.png](../../images/Ca07_Applied_evidence_for_tor_sign-in.png), [Set_user_high_risk_for_CA06_test.png](../../images/Set_user_high_risk_for_CA06_test.png), [CA06_reportonly_user_action_required_office1.png](../../images/CA06_reportonly_user_action_required_office1.png), [CA06_session_control_signin_frequency.png](../../images/CA06_session_control_signin_frequency.png), [CA06_Evidence.png](../../images/CA06_Evidence.png), [CA07_Evidence.png](../../images/CA07_Evidence.png) and [breakglass_account_exclude_evidence.png](../../images/breakglass_account_exclude_evidence.png). [CTR-IAM-008](control-tests/Identity_Control_Test_Records.md) links each of these against its test step.
+
 ```powershell
 # Draft. Exports the risk-based policies as JSON for the control-test evidence.
 # Sanitise object ids and personal data before committing.

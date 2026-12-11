@@ -237,14 +237,14 @@ Within about 30 minutes a test alert for each machine should appear in the Defen
 
 Evidence gathered here feeds the detection control-test records. It is sanitised before it is committed: tenant, subscription and workspace IDs, OrgId, device IDs, public and private IP addresses, and real user principal names are removed; lab labels (SRV01, CLIENT01, Client01, RGServer, jackie-sentinel) may remain.
 
-- Step 0 before state for both VMs (OnboardingState absent or 0), and the after state (OnboardingState 1, Sense running), as screenshots with OrgId masked.
-- Defender for Cloud plan page showing Servers Plan 1 On, with the trial or price status.
-- Intune EDR policy device status for Client01 (Succeeded).
-- Defender portal device inventory showing both machines as onboarded, with device IDs and IPs masked.
-- Sentinel data connector pages for Defender XDR, Entra ID and Microsoft 365 showing Connected and the selected tables.
-- The three KQL results from section 10, exported to CSV and sanitised, saved as `sentinel-table-coverage-SANITISED.csv`, `sentinel-device-coverage-SANITISED.csv` and `sentinel-usage-SANITISED.csv`.
-- The two test alerts and their incidents, with the resolution classification.
-- The workspace role assignments, with principal names reduced to the operator reference.
+The as-built evidence from the live run is captured below and recorded in CTR-DET-001. Note the two deviations from the original plan: both VMs were already onboarded from the Day 1 local script (so the "before" state already shows OnboardingState 1), and Defender for Servers was left Free rather than Plan 1 On.
+
+- [Det_BeforeState_onboarding_SRV01.png](../../images/Det_BeforeState_onboarding_SRV01.png) and [Det_BeforeState_onboarding_CLIENT01.png](../../images/Det_BeforeState_onboarding_CLIENT01.png): Step 0 state on both VMs (OnboardingState 1, Sense Running, AMRunningMode Normal), OrgId masked. [Install_Defender_on_RGServer.png](../../images/Install_Defender_on_RGServer.png) and [Install_Defender_On_client.png](../../images/Install_Defender_On_client.png): Defender present on each machine.
+- [Det_DefenderForCloud_pricing.png](../../images/Det_DefenderForCloud_pricing.png): Defender for Cloud plan page showing the Servers plan Free (the risk-accepted deviation from Plan 1), subscription identifier masked.
+- [Det_Device_Inventory_onboarded.png](../../images/Det_Device_Inventory_onboarded.png): Defender portal device inventory, both machines onboarded, device IDs and IPs masked.
+- [Det_Connector_DefenderXDR.png](../../images/Det_Connector_DefenderXDR.png), [Det_Connector_EntraID_diagsetting.png](../../images/Det_Connector_EntraID_diagsetting.png) and [Det_Connector_M365.png](../../images/Det_Connector_M365.png): the Defender XDR, Entra ID and Microsoft 365 connectors with the selected tables and categories. [Det_Sentinel_workspace_overview.png](../../images/Det_Sentinel_workspace_overview.png): the jackie-sentinel workspace overview.
+- [Det_Coverage_KQL.png](../../images/Det_Coverage_KQL.png) and [Det_coverage-SANITISED.csv](../../evidence/Det_coverage-SANITISED.csv): the coverage query and the per-source row counts.
+- The end-to-end test alert, its incident and the workspace role assignments are deferred to the analytics and simulation phase and recorded in CTR-DET-002.
 
 ## 12. Validation checklist
 

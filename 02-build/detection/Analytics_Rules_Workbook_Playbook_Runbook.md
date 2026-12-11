@@ -411,13 +411,13 @@ Test the automation path without an attack by rerunning the playbook against an 
 
 Evidence gathered here feeds CTR-DET-002. It is sanitised before it is committed: tenant, subscription and workspace identifiers, the Defender OrgId, device identifiers, public and private IP addresses, break-glass and other real account identifiers, and the playbook managed-identity object id are removed; lab labels (SRV01, CLIENT01, Client01, RGServer, jackie-sentinel) may remain.
 
-- The Analytics page showing the six JSL rules Enabled, with their severities and frequencies (identifiers masked).
-- The edit view of two or three representative rules showing the KQL and entity mapping.
-- The BreakGlassAccounts watchlist page with the account column masked, evidencing that AR-05 reads a watchlist rather than a hardcoded identifier.
-- The workbook JSON, saved as workbook-lab-detection-SANITISED.json with resourceIds and fallbackResourceIds blanked, plus a screenshot of each workbook section.
-- The playbook designer view (the ordered actions), the Identity blade showing the managed identity, and the role assignment confirming Responder only.
-- The automation rule JSL-Run-Notify-on-Detection showing the Contains JSL condition.
-- One sample notification (Teams message or email) and the matching incident enrichment comment, with account, host and IP values masked.
+- [det_analytics_6rules_enabled.png](../../images/det_analytics_6rules_enabled.png): the Analytics page showing the six JSL rules Enabled, with their severities and frequencies (identifiers masked).
+- [det_rule_AR01.png](../../images/det_rule_AR01.png), [det_rule_AR05.png](../../images/det_rule_AR05.png) and [det_rule_AR06.png](../../images/det_rule_AR06.png): the edit view of three representative rules showing the KQL and entity mapping.
+- [det_watchlist_breakglass_masked.png](../../images/det_watchlist_breakglass_masked.png): the BreakGlassAccounts watchlist page with the account column masked, evidencing that AR-05 reads a watchlist rather than a hardcoded identifier.
+- [workbook-lab-detection-SANITISED.json](../../evidence/workbook-lab-detection-SANITISED.json): the workbook definition with crossComponentResources, context.ownerId and fallbackResourceIds blanked. Section screenshots: [det_workbook_sectionA.png](../../images/det_workbook_sectionA.png), [det_workbook_sectionB.png](../../images/det_workbook_sectionB.png), [det_workbook_sectionC.png](../../images/det_workbook_sectionC.png), [det_workbook_sectionD.png](../../images/det_workbook_sectionD.png).
+- [det_playbook_designer.png](../../images/det_playbook_designer.png): the playbook designer view (the ordered actions). [det_playbook_identity_responder.png](../../images/det_playbook_identity_responder.png): the Identity blade and the role assignment confirming Microsoft Sentinel Responder only.
+- [det_automation_rule.png](../../images/det_automation_rule.png): the automation rule JSL-Run-Notify-on-Detection showing the analytic-rule-name condition (the six JSL rules).
+- One sample notification (email) and the matching incident enrichment comment, with account, host and IP values masked: produced by the Day 12 simulation and recorded in CTR-DET-002 (not yet captured).
 
 ## 9. Validation checklist
 

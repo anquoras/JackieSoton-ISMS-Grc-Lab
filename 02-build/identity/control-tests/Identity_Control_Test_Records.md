@@ -66,7 +66,10 @@ Expected result. The sign-in is not completed on the password alone. An MFA chal
 
 Actual result. CA01 is enforced (State = enabled), scoped to all users with grp-sec-BreakGlass excluded (evidence: ca-policies-asbuilt-SANITISED.json). Security defaults is disabled (evidence: security-defaults-state.json, IsEnabled = false), so CA01 is the sole MFA control. What If evaluation confirms CA01 would apply to tu.office1 and to QuocAnhLuu. The QuocAnhLuu interactive sign-in was challenged for a strong authentication method, confirming the MFA requirement fires in practice.
 
-Evidence. ca-policies-asbuilt-SANITISED.json (CA01, BuiltInControls = mfa, State = enabled, ExcludeGroups = break-glass group); security-defaults-state.json; What If results for tu.office1 and QuocAnhLuu.
+Evidence.
+- [ca-policies-asbuilt-SANITISED.json](../../../evidence/ca-policies-asbuilt-SANITISED.json): CA01, BuiltInControls = mfa, State = enabled, ExcludeGroups = break-glass group.
+- [security-defaults-state.json](../../../evidence/security-defaults-state.json): IsEnabled = false, so CA01 is the sole MFA control.
+- What If results for tu.office1 and QuocAnhLuu (operator-verified; not captured as a file).
 
 Verdict. Pass.
 
@@ -97,7 +100,9 @@ Expected result. The legacy authentication attempt is blocked and recorded in th
 
 Actual result. CA02 is enforced (State = enabled), scoped to legacy client app types (exchangeActiveSync, other) for all users with grp-sec-BreakGlass excluded (evidence: ca-policies-asbuilt-SANITISED.json). A functional legacy-authentication attempt was made on 2026-12-10 from CLIENT01, using IMAP basic authentication for the test persona tu.office1 (curl to imaps://outlook.office365.com:993). The attempt was denied. The IMAP service returned the capability list AUTH=XOAUTH2 LOGINDISABLED and offered no basic-authentication mechanism, so the client could not submit a basic-auth login and the connection was refused (curl error 67, Login denied). Legacy and basic authentication therefore cannot complete against the tenant. The refusal occurred at the Exchange Online protocol layer, where basic authentication is disabled org-wide and only modern OAuth (XOAUTH2) is offered, which is upstream of Entra ID, so the attempt did not reach Conditional Access and did not generate a CA02-attributed sign-in log line. CA02 remains enforced as the directory-level control that blocks legacy authentication for any endpoint not already disabled at the service.
 
-Evidence. images/CA02_imap_logindisabled.png (the curl IMAP attempt from CLIENT01 showing AUTH=XOAUTH2 LOGINDISABLED and Login denied). ca-policies-asbuilt-SANITISED.json (CA02, ClientAppTypes = exchangeActiveSync and other, BuiltInControls = block, State = enabled, ExcludeGroups = break-glass group).
+Evidence.
+- [CA02_imap_logindisabled.png](../../../images/CA02_imap_logindisabled.png): the curl IMAP attempt from CLIENT01 showing AUTH=XOAUTH2 LOGINDISABLED and Login denied.
+- [ca-policies-asbuilt-SANITISED.json](../../../evidence/ca-policies-asbuilt-SANITISED.json): CA02, ClientAppTypes = exchangeActiveSync and other, BuiltInControls = block, State = enabled, ExcludeGroups = break-glass group.
 
 Verdict. Pass. Legacy and basic authentication cannot authenticate against the tenant, so the control objective, legacy clients that cannot satisfy MFA are blocked, is met. In this tenant the block is delivered at the Exchange Online layer by the org-wide basic-authentication deprecation (evidenced by LOGINDISABLED and the XOAUTH2-only offer), with CA02 enforced as the Conditional Access guarantee at the directory layer.
 
@@ -128,7 +133,9 @@ Expected result. A push-only response does not satisfy CA03 and access is refuse
 
 Actual result. CA03 is enforced (State = enabled), targeting five privileged directory roles (Global Administrator, Privileged Role Administrator, Security Administrator, Conditional Access Administrator, User Administrator) with grp-sec-BreakGlass excluded, and requiring the built-in Phishing-resistant MFA authentication strength (AllowedCombinations: windowsHelloForBusiness, fido2, x509CertificateMultiFactor), evidence ca-policies-asbuilt-SANITISED.json. The main administrator account QuocAnhLuu registered a passkey (FIDO2), and its interactive sign-in required the passkey, confirming that a push-only or password-only response does not satisfy CA03. What If for QuocAnhLuu confirms CA03 would apply.
 
-Evidence. ca-policies-asbuilt-SANITISED.json (CA03, AuthenticationStrength combinations, IncludeRoles, State = enabled); QuocAnhLuu passkey registration confirmed via the security info page; What If result for QuocAnhLuu; QuocAnhLuu sign-in passkey prompt.
+Evidence.
+- [ca-policies-asbuilt-SANITISED.json](../../../evidence/ca-policies-asbuilt-SANITISED.json): CA03, AuthenticationStrength combinations, IncludeRoles, State = enabled.
+- QuocAnhLuu passkey registration confirmed via the security info page, the What If result for QuocAnhLuu, and the QuocAnhLuu sign-in passkey prompt (operator-verified; supplementary screenshots to capture when convenient).
 
 Verdict. Pass.
 
@@ -159,7 +166,9 @@ Expected result. A sign-in from outside the allowed countries is blocked by CA04
 
 Actual result. CA04 is held in report-only (State = enabledForReportingButNotEnforced), with the allowed-countries named location excluded from an all-locations block, and grp-sec-BreakGlass excluded (evidence: ca-policies-asbuilt-SANITISED.json). What If validation: a sign-in from the United States (outside the allowed named location) shows CA04 would apply (block), while a United Kingdom sign-in does not. A sign-in whose country is unknown also matches CA04, because the named location sets includeUnknownCountriesAndRegions = false. On 2026-12-10 the owner decided, as a documented risk-based decision, to retain CA04 in report-only rather than enforce it. The reasoning: the allowed set (GB, IE, FR, BE, NL, DE) models the simulated UK company, but the real operating location of the single operator is outside that set, so enforcing the current list as scoped (all cloud apps, all users except break-glass) would block the operator's own sign-ins to every cloud application; in a single-operator lab the lockout risk (R-29) outweighs the marginal security benefit of a geo-block whose allowed geography does not match the real sign-in geography. The block behaviour is validated by What If and by the report-only results; enforcement is deferred until the allowed-country list is aligned to the real sign-in geography or the administrator is excluded, at which point CA04 can be enforced and re-tested to lift this to Pass.
 
-Evidence. ca-policies-asbuilt-SANITISED.json (CA04, Locations IncludeLocations = All and ExcludeLocations = allowed named location, State = report-only); What If results for United States and United Kingdom.
+Evidence.
+- [ca-policies-asbuilt-SANITISED.json](../../../evidence/ca-policies-asbuilt-SANITISED.json): CA04, Locations IncludeLocations = All and ExcludeLocations = allowed named location, State = report-only.
+- What If results for United States (would block) and United Kingdom (permitted) (operator-verified; not captured as a file).
 
 Verdict. Risk-accepted. CA04 is retained in report-only as a documented risk-based decision (2026-12-10); the location block is validated by What If and report-only, and enforcement is deferred to avoid an operational lockout given the geography mismatch in this single-operator lab.
 
@@ -192,7 +201,12 @@ Actual result. CA05 was finalised and enforced on 2026-12-10, after CLIENT01 was
 
 Two enforcement cases were tested with the standard persona tu.office1. Pass case: tu.office1 signed in to Microsoft 365 from CLIENT01, which is Entra joined and marked compliant in Intune, and access was granted, CA05 satisfied by the compliantDevice control. Block case: tu.office1 attempted to sign in to Microsoft 365 from SRV01, which is neither compliant nor hybrid Entra joined, and access was blocked by CA05 on the device-compliance requirement. The Azure portal remained reachable from the non-compliant host after enforcement (the Azure Management app is outside the Office 365 scope). The Entra admin center and the Defender portal were initially blocked from the non-compliant host, because the Office 365 app group also covers Microsoft Graph and the Microsoft 365 admin surfaces; adding QuocAnhLuu to the CA05 exclusions restored administrator access to those portals from the non-compliant management host. The regular-user block case above (tu.office1) is unaffected by the administrator exclusion and continues to evidence the control.
 
-Evidence. CA05_enforce_pass_CLIENT01.png (tu.office1 granted Microsoft 365 access from the compliant CLIENT01). CA05_enforce_block_noncompliant.png (tu.office1 blocked from Microsoft 365 on the non-compliant SRV01, with the device-compliance grant shown). ca-policies-asbuilt-SANITISED.json (CA05, BuiltInControls = compliantDevice and domainJoinedDevice, grp-sec-BreakGlass excluded). Tenant, device and IP identifiers are masked in the screenshots.
+Evidence.
+- [CA05_enforce_pass_CLIENT01.png](../../../images/CA05_enforce_pass_CLIENT01.png): tu.office1 granted Microsoft 365 access from the compliant CLIENT01.
+- [CA05_enforce_block_noncompliant.png](../../../images/CA05_enforce_block_noncompliant.png): tu.office1 blocked from Microsoft 365 on the non-compliant SRV01, with the device-compliance grant shown.
+- [ca-policies-asbuilt-SANITISED.json](../../../evidence/ca-policies-asbuilt-SANITISED.json): CA05, BuiltInControls = compliantDevice and domainJoinedDevice, grp-sec-BreakGlass excluded.
+
+Tenant, device and IP identifiers are masked in the screenshots.
 
 Verdict. Pass. A compliant device is granted Microsoft 365 access and a non-compliant device is blocked, and the break-glass exclusion and the administrator management plane are preserved.
 
@@ -224,7 +238,10 @@ Expected result. Both break-glass accounts sign in successfully with every polic
 
 Actual result. Both break-glass accounts (bg.admin01, bg.admin02) hold a permanent active Global Administrator role (Active assignments, End time = Permanent) and are members of grp-sec-BreakGlass, which is excluded from every policy CA01 to CA05. The policy JSON confirms ExcludeGroups is set to the break-glass group on all five policies (evidence: ca-policies-asbuilt-SANITISED.json). What If for bg.admin01 confirmed CA01, CA02 and CA03 would not apply, user excluded, verified by the operator. Both break-glass accounts signed in successfully with CA01 to CA03 enforced. Each break-glass account was given a phishing-resistant passkey, held on a separate device, with credentials and recovery material stored offline.
 
-Evidence. ca-policies-asbuilt-SANITISED.json (ExcludeGroups = break-glass group on CA01 to CA05); Active assignments view (Global Administrator, Permanent, both accounts); operator confirmation of break-glass sign-in under enforcement. The full-width What If screenshot for bg.admin01 could not be captured; the result is recorded as operator-verified and is independently supported by the policy JSON exclusions.
+Evidence.
+- [ca-policies-asbuilt-SANITISED.json](../../../evidence/ca-policies-asbuilt-SANITISED.json): ExcludeGroups = break-glass group on CA01 to CA05.
+- [breakglass_account_exclude_evidence.png](../../../images/breakglass_account_exclude_evidence.png): What If for the break-glass account, no Conditional Access policy applies.
+- Active assignments view (Global Administrator, Permanent, both accounts) and operator confirmation of break-glass sign-in under enforcement. The full-width What If screenshot for bg.admin01 could not be captured; the result is recorded as operator-verified and is independently supported by the policy JSON exclusions.
 
 Verdict. Pass.
 
@@ -257,7 +274,13 @@ Expected result. No standing privileged role is present before activation. Activ
 
 Actual result. tu.admin1 was made eligible, not active, for the three least-privilege roles User Administrator, Security Administrator and Conditional Access Administrator, with no standing privileged role and no Global Administrator eligibility or assignment. The eligible-assignments export lists exactly those three roles against tu.admin1 (RoleDefinitionId values fe930be7 User Administrator, 194ae4cb Security Administrator, b1be1c3e Conditional Access Administrator), each with an eligibility window of 180 days (evidence: pim-eligible-assignments-SANITISED.json). The active-assignments export confirms the only permanent Global Administrator holders are the main administrator and the two break-glass accounts, and that tu.admin1 holds no standing (Assigned) role (evidence: pim-active-assignments-SANITISED.json). Role-activation settings were applied requiring MFA and a justification, capping the activation at four hours (PT4H), with approval required on the Security Administrator role. An activation test was performed: tu.admin1 activated the User Administrator role, was challenged for MFA and required to enter a justification before the role became active, and the activation was created time-bound. The resulting activation appears in the active-assignments export as AssignmentType = Activated for tu.admin1 with a bounded EndDateTime, distinct from the permanent Assigned Global Administrator holders.
 
-Evidence. pim-eligible-assignments-SANITISED.json (tu.admin1 eligible for User Administrator, Security Administrator, Conditional Access Administrator; 180-day eligibility; no Global Administrator); pim-active-assignments-SANITISED.json (permanent Global Administrator limited to the main admin and two break-glass accounts; tu.admin1 present only as a time-bound Activated User Administrator). Screenshots: Allocate_admin_account_with_3_roles.png (eligible assignment of the three least-privilege roles), Set-activiation-rules-for-admin-account.png (activation settings: MFA, justification, four-hour cap, approval on Security Administrator), MFA_require.png and dashboard_activate_role_for_user_admin.png (activation challenged for MFA and justification), Activated_role_after_completion_requirement.png (role active only after the requirements were met).
+Evidence.
+- [pim-eligible-assignments-SANITISED.json](../../../evidence/pim-eligible-assignments-SANITISED.json): tu.admin1 eligible for User Administrator, Security Administrator, Conditional Access Administrator; 180-day eligibility; no Global Administrator.
+- [pim-active-assignments-SANITISED.json](../../../evidence/pim-active-assignments-SANITISED.json): permanent Global Administrator limited to the main admin and two break-glass accounts; tu.admin1 present only as a time-bound Activated User Administrator.
+- [Allocate_admin_account_with_3_roles.png](../../../images/Allocate_admin_account_with_3_roles.png): eligible assignment of the three least-privilege roles.
+- [Set-activiation-rules-for-admin-account.png](../../../images/Set-activiation-rules-for-admin-account.png): activation settings, MFA, justification, four-hour cap, approval on Security Administrator.
+- [MFA_require.png](../../../images/MFA_require.png) and [dashboard_activate_role_for_user_admin.png](../../../images/dashboard_activate_role_for_user_admin.png): activation challenged for MFA and justification.
+- [Activated_role_after_completion_requirement.png](../../../images/Activated_role_after_completion_requirement.png): role active only after the requirements were met.
 
 Verdict. Pass. The persona holds no standing privileged role, is eligible only for a least-privilege role set, and activation enforced MFA, a justification and a four-hour time bound as designed.
 
@@ -300,7 +323,14 @@ A weekly risk-review cycle was run. Get-MgRiskyUser and Get-MgRiskDetection list
 
 Authentication-method registration was checked as a precondition for the response to be actionable: tu.admin1 holds a passkey, Microsoft Authenticator and software OTP; the test persona tu.office1 was registered for MFA before the test so the response path could complete (evidence: registration-details report, B4).
 
-Evidence. risk-policies-asbuilt-SANITISED.json (CA06 and CA07 definitions, report-only, break-glass excluded); risk-detections-SANITISED.json (anonymizedIPAddress medium and high and adminConfirmedUserCompromised high for tu.office1, all remediated or dismissed; genuine anomalousToken and suspiciousAuthAppApproval for QuocAnhLuu, dismissed); screenshots in images/: Login_using_credentials_in_Tor_browser.png and Ca07_Applied_evidence_for_tor_sign-in.png (CA07 report-only Success on the risky sign-in), Set_user_high_risk_for_CA06_test.png, CA06_reportonly_user_action_required_office1.png and CA06_session_control_signin_frequency.png (CA06 report-only User action required on high user risk, with its session control), CA06_Evidence.png and CA07_Evidence.png (What If for tu.office1, both policies would apply), breakglass_account_exclude_evidence.png (What If for the break-glass account, neither policy applies); the authentication-method registration-details report.
+Evidence.
+- [risk-policies-asbuilt-SANITISED.json](../../../evidence/risk-policies-asbuilt-SANITISED.json): CA06 and CA07 definitions, report-only, break-glass excluded.
+- [risk-detections-SANITISED.json](../../../evidence/risk-detections-SANITISED.json): anonymizedIPAddress medium and high and adminConfirmedUserCompromised high for tu.office1, all remediated or dismissed; genuine anomalousToken and suspiciousAuthAppApproval for QuocAnhLuu, dismissed.
+- [Login_using_credentials_in_Tor_browser.png](../../../images/Login_using_credentials_in_Tor_browser.png) and [Ca07_Applied_evidence_for_tor_sign-in.png](../../../images/Ca07_Applied_evidence_for_tor_sign-in.png): CA07 report-only Success on the risky sign-in.
+- [Set_user_high_risk_for_CA06_test.png](../../../images/Set_user_high_risk_for_CA06_test.png), [CA06_reportonly_user_action_required_office1.png](../../../images/CA06_reportonly_user_action_required_office1.png) and [CA06_session_control_signin_frequency.png](../../../images/CA06_session_control_signin_frequency.png): CA06 report-only User action required on high user risk, with its session control.
+- [CA06_Evidence.png](../../../images/CA06_Evidence.png) and [CA07_Evidence.png](../../../images/CA07_Evidence.png): What If for tu.office1, both policies would apply.
+- [breakglass_account_exclude_evidence.png](../../../images/breakglass_account_exclude_evidence.png): What If for the break-glass account, neither policy applies.
+- The authentication-method registration-details report (operator-verified; not committed as a file).
 
 Verdict. Pass (report-only validated; enforcement deferred by design). Both policies trigger on the correct risk condition, apply the designed response, exclude break-glass, and the risk-review routine operates and records triage decisions. Enforcement is deliberately deferred until the report-only observation window is reviewed, consistent with the BLD-IAM-001 section 9 safe-rollout discipline and R-29.
 

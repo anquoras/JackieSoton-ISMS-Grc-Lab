@@ -186,6 +186,8 @@ Evidence to export and store under the repository evidence folder or in the cont
 - The command transcript or a note of the baseline switch used (member-server or non-domain-joined) and the baseline package version.
 - A confirmation that the rollback snapshot was taken, by snapshot name and date, without the full resource identifier.
 
+As built, this evidence is committed as [srv01-policyanalyzer-before-SANITISED.tsv](../../evidence/srv01-policyanalyzer-before-SANITISED.tsv) / [.xlsx](../../evidence/srv01-policyanalyzer-before-SANITISED.xlsx) and [srv01-policyanalyzer-after-SANITISED.tsv](../../evidence/srv01-policyanalyzer-after-SANITISED.tsv) / [.xlsx](../../evidence/srv01-policyanalyzer-after-SANITISED.xlsx), with [Disk_Snapshot_RGServer_creation.png](../../images/Disk_Snapshot_RGServer_creation.png) (the rollback snapshot) and [Install_Defender_on_RGServer.png](../../images/Install_Defender_on_RGServer.png) under images/. [CTR-CFG-001](control-tests/Secure_Configuration_Control_Test_Records.md) links each of these and records the before 282 / after 35 / delta 247 result.
+
 ```powershell
 # Draft. Writes a sanitised summary of the measured result for the control-test evidence.
 # Fill the figures in from the Policy Analyzer comparisons. Do not record real hostnames, IPs or GUIDs.

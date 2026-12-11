@@ -295,6 +295,8 @@ Evidence to export and store under the repository evidence folder or in the cont
 - A short record of the before figure, the after figure, the delta, the baseline version, and any explained residuals.
 - A confirmation that the rollback snapshot was taken, by snapshot name and date, without the full resource identifier.
 
+As built, this evidence is committed as [client01-policyanalyzer-before-SANITISED.tsv](../../evidence/client01-policyanalyzer-before-SANITISED.tsv) / [.xlsx](../../evidence/client01-policyanalyzer-before-SANITISED.xlsx) and [client01-policyanalyzer-after-SANITISED.tsv](../../evidence/client01-policyanalyzer-after-SANITISED.tsv) / [.xlsx](../../evidence/client01-policyanalyzer-after-SANITISED.xlsx), with the Intune screenshots under images/: [Client01_Baseline_device_status.png](../../images/Client01_Baseline_device_status.png), [Client01_Baseline_per_setting_status.png](../../images/Client01_Baseline_per_setting_status.png), [Client01_MDM_RDP_rule_status.png](../../images/Client01_MDM_RDP_rule_status.png), [Client01_Compliance_evidence.png](../../images/Client01_Compliance_evidence.png), [Client01_Firewall_and_UserRights_effective.png](../../images/Client01_Firewall_and_UserRights_effective.png) and [Install_Defender_On_client.png](../../images/Install_Defender_On_client.png). [CTR-CFG-002](control-tests/Secure_Configuration_Control_Test_Records.md) links each of these and records the before 371 / after 98 / delta 273 result.
+
 ```powershell
 # Draft. Writes a sanitised summary of the measured result for the control-test evidence.
 # Fill the figures in from the Policy Analyzer comparisons and the Intune reports.

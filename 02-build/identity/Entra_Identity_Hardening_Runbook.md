@@ -516,6 +516,8 @@ Evidence to export and store under evidence or in the control-test records:
 - Screenshots of the report-only results and of the What If evaluations for each persona.
 - Sign-in log entries showing the policy applied and the result, sanitised.
 
+As built, this evidence is committed as [ca-policies-asbuilt-SANITISED.json](../../evidence/ca-policies-asbuilt-SANITISED.json) and [security-defaults-state.json](../../evidence/security-defaults-state.json), with the per-control screenshots ([CA02_imap_logindisabled.png](../../images/CA02_imap_logindisabled.png), [CA05_enforce_pass_CLIENT01.png](../../images/CA05_enforce_pass_CLIENT01.png), [CA05_enforce_block_noncompliant.png](../../images/CA05_enforce_block_noncompliant.png), [breakglass_account_exclude_evidence.png](../../images/breakglass_account_exclude_evidence.png)) under images/. Each control-test record in [Identity_Control_Test_Records.md](control-tests/Identity_Control_Test_Records.md) (CTR-IAM-001 to 006) links its own specific evidence files.
+
 ```powershell
 # Draft. Exports the Conditional Access policies as JSON for the control-test evidence.
 # Sanitise object ids and any personal data before committing.

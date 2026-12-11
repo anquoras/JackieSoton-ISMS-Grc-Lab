@@ -323,6 +323,8 @@ A quarterly access review over the eligible assignments confirms that each eligi
 
 PIM records every eligible assignment, activation, approval and setting change. Export the privileged-access evidence for the control-test records, sanitising object IDs and personal data before committing.
 
+As built, this evidence is committed as [pim-eligible-assignments-SANITISED.json](../../evidence/pim-eligible-assignments-SANITISED.json) and [pim-active-assignments-SANITISED.json](../../evidence/pim-active-assignments-SANITISED.json), with the activation screenshots under images/: [Allocate_admin_account_with_3_roles.png](../../images/Allocate_admin_account_with_3_roles.png), [Set-activiation-rules-for-admin-account.png](../../images/Set-activiation-rules-for-admin-account.png), [MFA_require.png](../../images/MFA_require.png), [dashboard_activate_role_for_user_admin.png](../../images/dashboard_activate_role_for_user_admin.png) and [Activated_role_after_completion_requirement.png](../../images/Activated_role_after_completion_requirement.png). [CTR-IAM-007](control-tests/Identity_Control_Test_Records.md) links each of these against its test step.
+
 ```powershell
 # Draft. Exports the current eligible and active role assignments as JSON evidence.
 # Sanitise object ids and any personal data before committing.
