@@ -1,0 +1,55 @@
+[
+    {
+        "_comment": "SANITISED. Real tenant object IDs and opaque schedule instance IDs replaced with placeholders. RoleDefinitionId values are public Entra built-in role template IDs. Placeholders: 1111...1111 = tu.admin1 (least-privilege PIM admin); 2222.../3333.../4444... = three permanent Global Administrator holders (owner GA plus two break-glass accounts). AssignmentType Assigned = permanent/standing; Activated = time-bound activation produced by a PIM activation request.",
+        "AssignmentType": "Assigned",
+        "DirectoryScopeId": "/",
+        "EndDateTime": null,
+        "Id": "SANITISED-ASSIGNMENT-INSTANCE-ID",
+        "MemberType": "Direct",
+        "PrincipalId": "22222222-2222-2222-2222-222222222222",
+        "RoleAssignmentOriginId": "SANITISED-ASSIGNMENT-ORIGIN-ID",
+        "RoleAssignmentScheduleId": "SANITISED-ASSIGNMENT-SCHEDULE-ID",
+        "RoleDefinitionId": "62e90394-69f5-4237-9190-012177145e10",
+        "RoleDefinitionName": "Global Administrator",
+        "StartDateTime": "/Date(1796146252287)/"
+    },
+    {
+        "AssignmentType": "Assigned",
+        "DirectoryScopeId": "/",
+        "EndDateTime": null,
+        "Id": "SANITISED-ASSIGNMENT-INSTANCE-ID",
+        "MemberType": "Direct",
+        "PrincipalId": "33333333-3333-3333-3333-333333333333",
+        "RoleAssignmentOriginId": "SANITISED-ASSIGNMENT-ORIGIN-ID",
+        "RoleAssignmentScheduleId": "SANITISED-ASSIGNMENT-SCHEDULE-ID",
+        "RoleDefinitionId": "62e90394-69f5-4237-9190-012177145e10",
+        "RoleDefinitionName": "Global Administrator",
+        "StartDateTime": "/Date(1796146255547)/"
+    },
+    {
+        "AssignmentType": "Activated",
+        "DirectoryScopeId": "/",
+        "EndDateTime": "/Date(1796426540687)/",
+        "Id": "SANITISED-ASSIGNMENT-INSTANCE-ID",
+        "MemberType": "Direct",
+        "PrincipalId": "11111111-1111-1111-1111-111111111111",
+        "RoleAssignmentOriginId": "SANITISED-ASSIGNMENT-ORIGIN-ID",
+        "RoleAssignmentScheduleId": "SANITISED-ASSIGNMENT-SCHEDULE-ID",
+        "RoleDefinitionId": "fe930be7-5e62-47db-91af-98c3a49a38b1",
+        "RoleDefinitionName": "User Administrator",
+        "StartDateTime": "/Date(1796412141463)/"
+    },
+    {
+        "AssignmentType": "Assigned",
+        "DirectoryScopeId": "/",
+        "EndDateTime": null,
+        "Id": "SANITISED-ASSIGNMENT-INSTANCE-ID",
+        "MemberType": "Direct",
+        "PrincipalId": "44444444-4444-4444-4444-444444444444",
+        "RoleAssignmentOriginId": "SANITISED-ASSIGNMENT-ORIGIN-ID",
+        "RoleAssignmentScheduleId": "SANITISED-ASSIGNMENT-SCHEDULE-ID",
+        "RoleDefinitionId": "62e90394-69f5-4237-9190-012177145e10",
+        "RoleDefinitionName": "Global Administrator",
+        "StartDateTime": null
+    }
+]

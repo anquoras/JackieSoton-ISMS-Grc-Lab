@@ -14,7 +14,7 @@
 | Owner | ISMS Project Lead |
 | Date issued | 2026-11-23 |
 | Next review | 2027-11-23 (annual) |
-| Related documents | Business_Case.md (GOV-BC-001), ISMS_Scope_Statement (GOV-SC-001, Day 2) |
+| Related documents | Business_Case.md (GOV-BC-001), ISMS_Scope_Statement (GOV-SC-001) |
 
 ## 1. Purpose
 
@@ -89,7 +89,7 @@ The company operates a mixed working model that shapes its threat exposure. Offi
 
 ## 9. Key business processes and indicative criticality
 
-The following processes are the ones whose disruption would most affect the business. Indicative criticality is recorded here to seed the Day 14 business impact analysis, where recovery objectives are set formally.
+The following processes are the ones whose disruption would most affect the business. Indicative criticality is recorded here to seed the business impact analysis, where recovery objectives are set formally.
 
 - Container and freight dispatch and transport planning is the revenue-generating core and is assessed as very high criticality, since an outage halts deliveries within hours.
 - Customs declaration and clearance is high criticality, because delayed declarations hold goods at the port and incur demurrage charges.

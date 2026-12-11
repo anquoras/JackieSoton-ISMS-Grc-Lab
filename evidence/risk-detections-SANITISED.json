@@ -1,0 +1,155 @@
+[
+    {
+        "_comment": "SANITISED. Public IP addresses removed: Tor exit-node IPs shown as TOR-EXIT-IP (anonymised network used to generate the controlled sign-in-risk test), the operator's own public IP shown as OWNER-IP. Test-persona UPNs (tu.*) retained per project convention; the owner administrator account is shown under its established repository label QuocAnhLuu. Timestamps retained as returned by Graph. This window covers the controlled CA06/CA07 test on 2026-12-04 and two pre-existing genuine detections triaged in the same review.",
+        "DetectedDateTime": "/Date(1796424147476)/",
+        "RiskEventType": "anonymizedIPAddress",
+        "RiskLevel": "high",
+        "RiskState": "remediated",
+        "UserPrincipalName": "tu.office1@JackieSoton.onmicrosoft.com",
+        "IPAddress": "TOR-EXIT-IP"
+    },
+    {
+        "DetectedDateTime": "/Date(1796424404460)/",
+        "RiskEventType": "anonymizedIPAddress",
+        "RiskLevel": "medium",
+        "RiskState": "remediated",
+        "UserPrincipalName": "tu.office1@JackieSoton.onmicrosoft.com",
+        "IPAddress": "TOR-EXIT-IP"
+    },
+    {
+        "DetectedDateTime": "/Date(1796425177312)/",
+        "RiskEventType": "anonymizedIPAddress",
+        "RiskLevel": "medium",
+        "RiskState": "remediated",
+        "UserPrincipalName": "tu.office1@JackieSoton.onmicrosoft.com",
+        "IPAddress": "TOR-EXIT-IP"
+    },
+    {
+        "DetectedDateTime": "/Date(1796425196259)/",
+        "RiskEventType": "anonymizedIPAddress",
+        "RiskLevel": "medium",
+        "RiskState": "remediated",
+        "UserPrincipalName": "tu.office1@JackieSoton.onmicrosoft.com",
+        "IPAddress": "TOR-EXIT-IP"
+    },
+    {
+        "DetectedDateTime": "/Date(1796425180993)/",
+        "RiskEventType": "anonymizedIPAddress",
+        "RiskLevel": "medium",
+        "RiskState": "remediated",
+        "UserPrincipalName": "tu.office1@JackieSoton.onmicrosoft.com",
+        "IPAddress": "TOR-EXIT-IP"
+    },
+    {
+        "DetectedDateTime": "/Date(1796425187112)/",
+        "RiskEventType": "anonymizedIPAddress",
+        "RiskLevel": "medium",
+        "RiskState": "remediated",
+        "UserPrincipalName": "tu.office1@JackieSoton.onmicrosoft.com",
+        "IPAddress": "TOR-EXIT-IP"
+    },
+    {
+        "DetectedDateTime": "/Date(1795908136873)/",
+        "RiskEventType": "suspiciousAuthAppApproval",
+        "RiskLevel": "low",
+        "RiskState": "dismissed",
+        "UserPrincipalName": "QuocAnhLuu@JackieSoton.onmicrosoft.com",
+        "IPAddress": "OWNER-IP"
+    },
+    {
+        "DetectedDateTime": "/Date(1796150002374)/",
+        "RiskEventType": "anomalousToken",
+        "RiskLevel": "medium",
+        "RiskState": "dismissed",
+        "UserPrincipalName": "QuocAnhLuu@JackieSoton.onmicrosoft.com",
+        "IPAddress": "OWNER-IP"
+    },
+    {
+        "DetectedDateTime": "/Date(1796149997366)/",
+        "RiskEventType": "anomalousToken",
+        "RiskLevel": "medium",
+        "RiskState": "dismissed",
+        "UserPrincipalName": "QuocAnhLuu@JackieSoton.onmicrosoft.com",
+        "IPAddress": "OWNER-IP"
+    },
+    {
+        "DetectedDateTime": "/Date(1796424683340)/",
+        "RiskEventType": "suspiciousCredentialAddition",
+        "RiskLevel": "medium",
+        "RiskState": "remediated",
+        "UserPrincipalName": "tu.office1@JackieSoton.onmicrosoft.com",
+        "IPAddress": ""
+    },
+    {
+        "DetectedDateTime": "/Date(1796425021595)/",
+        "RiskEventType": "anonymizedIPAddress",
+        "RiskLevel": "medium",
+        "RiskState": "remediated",
+        "UserPrincipalName": "tu.office1@JackieSoton.onmicrosoft.com",
+        "IPAddress": "TOR-EXIT-IP"
+    },
+    {
+        "DetectedDateTime": "/Date(1796425195589)/",
+        "RiskEventType": "anonymizedIPAddress",
+        "RiskLevel": "medium",
+        "RiskState": "remediated",
+        "UserPrincipalName": "tu.office1@JackieSoton.onmicrosoft.com",
+        "IPAddress": "TOR-EXIT-IP"
+    },
+    {
+        "DetectedDateTime": "/Date(1796425179128)/",
+        "RiskEventType": "anonymizedIPAddress",
+        "RiskLevel": "medium",
+        "RiskState": "remediated",
+        "UserPrincipalName": "tu.office1@JackieSoton.onmicrosoft.com",
+        "IPAddress": "TOR-EXIT-IP"
+    },
+    {
+        "DetectedDateTime": "/Date(1796425196033)/",
+        "RiskEventType": "anonymizedIPAddress",
+        "RiskLevel": "medium",
+        "RiskState": "remediated",
+        "UserPrincipalName": "tu.office1@JackieSoton.onmicrosoft.com",
+        "IPAddress": "TOR-EXIT-IP"
+    },
+    {
+        "DetectedDateTime": "/Date(1796425196105)/",
+        "RiskEventType": "anonymizedIPAddress",
+        "RiskLevel": "medium",
+        "RiskState": "remediated",
+        "UserPrincipalName": "tu.office1@JackieSoton.onmicrosoft.com",
+        "IPAddress": "TOR-EXIT-IP"
+    },
+    {
+        "DetectedDateTime": "/Date(1796425179417)/",
+        "RiskEventType": "anonymizedIPAddress",
+        "RiskLevel": "medium",
+        "RiskState": "remediated",
+        "UserPrincipalName": "tu.office1@JackieSoton.onmicrosoft.com",
+        "IPAddress": "TOR-EXIT-IP"
+    },
+    {
+        "DetectedDateTime": "/Date(1796425224041)/",
+        "RiskEventType": "anonymizedIPAddress",
+        "RiskLevel": "medium",
+        "RiskState": "remediated",
+        "UserPrincipalName": "tu.office1@JackieSoton.onmicrosoft.com",
+        "IPAddress": "TOR-EXIT-IP"
+    },
+    {
+        "DetectedDateTime": "/Date(1796425195840)/",
+        "RiskEventType": "anonymizedIPAddress",
+        "RiskLevel": "medium",
+        "RiskState": "remediated",
+        "UserPrincipalName": "tu.office1@JackieSoton.onmicrosoft.com",
+        "IPAddress": "TOR-EXIT-IP"
+    },
+    {
+        "DetectedDateTime": "/Date(1796426844903)/",
+        "RiskEventType": "adminConfirmedUserCompromised",
+        "RiskLevel": "high",
+        "RiskState": "dismissed",
+        "UserPrincipalName": "tu.office1@JackieSoton.onmicrosoft.com",
+        "IPAddress": ""
+    }
+]

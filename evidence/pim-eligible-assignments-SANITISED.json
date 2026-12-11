@@ -1,0 +1,39 @@
+[
+    {
+        "_comment": "SANITISED. Real tenant object IDs and opaque schedule instance IDs replaced with placeholders. RoleDefinitionId values are public Entra built-in role template IDs, retained to evidence which roles were made eligible. Placeholder 1111...1111 = tu.admin1 (least-privilege PIM-managed admin).",
+        "AppScopeId": null,
+        "DirectoryScopeId": "/",
+        "EndDateTime": "/Date(1811962470173)/",
+        "Id": "SANITISED-ELIGIBILITY-INSTANCE-ID",
+        "MemberType": "Direct",
+        "PrincipalId": "11111111-1111-1111-1111-111111111111",
+        "RoleDefinitionId": "fe930be7-5e62-47db-91af-98c3a49a38b1",
+        "RoleDefinitionName": "User Administrator",
+        "RoleEligibilityScheduleId": "SANITISED-ELIGIBILITY-SCHEDULE-ID",
+        "StartDateTime": "/Date(1796410470367)/"
+    },
+    {
+        "AppScopeId": null,
+        "DirectoryScopeId": "/",
+        "EndDateTime": "/Date(1811962473210)/",
+        "Id": "SANITISED-ELIGIBILITY-INSTANCE-ID",
+        "MemberType": "Direct",
+        "PrincipalId": "11111111-1111-1111-1111-111111111111",
+        "RoleDefinitionId": "194ae4cb-b126-40b2-bd5b-6091b380977d",
+        "RoleDefinitionName": "Security Administrator",
+        "RoleEligibilityScheduleId": "SANITISED-ELIGIBILITY-SCHEDULE-ID",
+        "StartDateTime": "/Date(1796410473457)/"
+    },
+    {
+        "AppScopeId": null,
+        "DirectoryScopeId": "/",
+        "EndDateTime": "/Date(1811962471753)/",
+        "Id": "SANITISED-ELIGIBILITY-INSTANCE-ID",
+        "MemberType": "Direct",
+        "PrincipalId": "11111111-1111-1111-1111-111111111111",
+        "RoleDefinitionId": "b1be1c3e-b65d-4f19-8427-f6fa0d97feb9",
+        "RoleDefinitionName": "Conditional Access Administrator",
+        "RoleEligibilityScheduleId": "SANITISED-ELIGIBILITY-SCHEDULE-ID",
+        "StartDateTime": "/Date(1796410471960)/"
+    }
+]

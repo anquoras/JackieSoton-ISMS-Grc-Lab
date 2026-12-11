@@ -1,0 +1,339 @@
+Policy Type	Policy Group or Registry Key	Policy Setting	Baseline(s)	Effective state
+Audit Policy	Account Logon	Credential Validation	***CONFLICT***	Success and Failure
+Audit Policy	Account Logon	Kerberos Authentication Service	Success and Failure	No Auditing
+Audit Policy	Account Logon	Kerberos Service Ticket Operations	Failure	No Auditing
+Audit Policy	Account Management	Computer Account Management	Success	No Auditing
+Audit Policy	Account Management	Other Account Management Events	Success	Success and Failure
+Audit Policy	Account Management	Security Group Management	Success	Success and Failure
+Audit Policy	Account Management	User Account Management	Success and Failure	Success and Failure
+Audit Policy	Detailed Tracking	PNP Activity	Success	Success and Failure
+Audit Policy	Detailed Tracking	Process Creation	Success	Success
+Audit Policy	DS Access	Directory Service Access	Failure	No Auditing
+Audit Policy	DS Access	Directory Service Changes	Success	Success and Failure
+Audit Policy	Logon/Logoff	Account Lockout	Failure	Success and Failure
+Audit Policy	Logon/Logoff	Group Membership	Success	Success
+Audit Policy	Logon/Logoff	Logon	Success and Failure	Success and Failure
+Audit Policy	Logon/Logoff	Other Logon/Logoff Events	Success and Failure	Success and Failure
+Audit Policy	Logon/Logoff	Special Logon	Success	Success
+Audit Policy	Object Access	Detailed File Share	Failure	Failure
+Audit Policy	Object Access	File Share	Success and Failure	Success and Failure
+Audit Policy	Object Access	Other Object Access Events	Success and Failure	Success and Failure
+Audit Policy	Object Access	Removable Storage	Success and Failure	Success and Failure
+Audit Policy	Policy Change	Audit Policy Change	Success	Success and Failure
+Audit Policy	Policy Change	Authentication Policy Change	Success	Success
+Audit Policy	Policy Change	MPSSVC Rule-Level Policy Change	Success and Failure	Success and Failure
+Audit Policy	Policy Change	Other Policy Change Events	Failure	Failure
+Audit Policy	Privilege Use	Sensitive Privilege Use	Success and Failure	Success and Failure
+Audit Policy	System	Other System Events	Success and Failure	Success and Failure
+Audit Policy	System	Security State Change	Success	Success
+Audit Policy	System	Security System Extension	Success	Success and Failure
+Audit Policy	System	System Integrity	Success and Failure	Success and Failure
+HKCU	Software\Policies\Microsoft\Internet Explorer\Control Panel	FormSuggest Passwords	1	1
+HKCU	Software\Policies\Microsoft\Internet Explorer\Main	FormSuggest Passwords	no	no
+HKCU	Software\Policies\Microsoft\Internet Explorer\Main	FormSuggest PW Ask	no	no
+HKLM	Software\Microsoft\Windows NT\CurrentVersion\Winlogon	ScRemoveOption	1	1
+HKLM	Software\Microsoft\Windows\CurrentVersion\Policies\Explorer	NoAutorun	1	1
+HKLM	Software\Microsoft\Windows\CurrentVersion\Policies\Explorer	NoDriveTypeAutoRun	255	255
+HKLM	Software\Microsoft\Windows\CurrentVersion\Policies\Ext	RunThisTimeEnabled	0	0
+HKLM	Software\Microsoft\Windows\CurrentVersion\Policies\Ext	VersionCheckEnabled	1	1
+HKLM	Software\Microsoft\Windows\CurrentVersion\Policies\System	ConsentPromptBehaviorAdmin	2	2
+HKLM	Software\Microsoft\Windows\CurrentVersion\Policies\System	ConsentPromptBehaviorUser	0	0
+HKLM	Software\Microsoft\Windows\CurrentVersion\Policies\System	DisableAutomaticRestartSignOn	1	1
+HKLM	Software\Microsoft\Windows\CurrentVersion\Policies\System	EnableInstallerDetection	1	1
+HKLM	Software\Microsoft\Windows\CurrentVersion\Policies\System	EnableLUA	1	1
+HKLM	Software\Microsoft\Windows\CurrentVersion\Policies\System	EnableSecureUIAPaths	1	1
+HKLM	Software\Microsoft\Windows\CurrentVersion\Policies\System	EnableVirtualization	1	1
+HKLM	Software\Microsoft\Windows\CurrentVersion\Policies\System	FilterAdministratorToken	1	1
+HKLM	Software\Microsoft\Windows\CurrentVersion\Policies\System	InactivityTimeoutSecs	900	900
+HKLM	Software\Microsoft\Windows\CurrentVersion\Policies\System	LocalAccountTokenFilterPolicy	0	1
+HKLM	Software\Microsoft\Windows\CurrentVersion\Policies\System\CredSSP\Parameters	AllowEncryptionOracle	0	0
+HKLM	Software\Policies\Microsoft Services\AdmPwd	AdmPwdEnabled	1	1
+HKLM	Software\Policies\Microsoft\Biometrics\FacialFeatures	EnhancedAntiSpoofing	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Download	CheckExeSignatures	yes	yes
+HKLM	Software\Policies\Microsoft\Internet Explorer\Download	RunInvalidSignatures	0	0
+HKLM	Software\Policies\Microsoft\Internet Explorer\Feeds	DisableEnclosureDownload	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main	DisableEPMCompat	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main	Isolation	PMEM	PMEM
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main	Isolation64Bit	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_DISABLE_MK_PROTOCOL	(Reserved)	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_DISABLE_MK_PROTOCOL	explorer.exe	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_DISABLE_MK_PROTOCOL	iexplore.exe	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_MIME_HANDLING	(Reserved)	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_MIME_HANDLING	explorer.exe	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_MIME_HANDLING	iexplore.exe	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_MIME_SNIFFING	(Reserved)	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_MIME_SNIFFING	explorer.exe	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_MIME_SNIFFING	iexplore.exe	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_RESTRICT_ACTIVEXINSTALL	(Reserved)	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_RESTRICT_ACTIVEXINSTALL	explorer.exe	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_RESTRICT_ACTIVEXINSTALL	iexplore.exe	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_RESTRICT_FILEDOWNLOAD	(Reserved)	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_RESTRICT_FILEDOWNLOAD	explorer.exe	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_RESTRICT_FILEDOWNLOAD	iexplore.exe	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_SECURITYBAND	(Reserved)	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_SECURITYBAND	explorer.exe	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_SECURITYBAND	iexplore.exe	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_WINDOW_RESTRICTIONS	(Reserved)	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_WINDOW_RESTRICTIONS	explorer.exe	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_WINDOW_RESTRICTIONS	iexplore.exe	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_ZONE_ELEVATION	(Reserved)	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_ZONE_ELEVATION	explorer.exe	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_ZONE_ELEVATION	iexplore.exe	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\PhishingFilter	EnabledV9	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\PhishingFilter	PreventOverride	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\PhishingFilter	PreventOverrideAppRepUnknown	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Restrictions	NoCrashDetection	1	1
+HKLM	Software\Policies\Microsoft\Internet Explorer\Security	DisableSecuritySettingsCheck	0	0
+HKLM	Software\Policies\Microsoft\Internet Explorer\Security\ActiveX	BlockNonAdminActiveXInstall	1	1
+HKLM	Software\Policies\Microsoft\Windows Defender	PUAProtection	1	1
+HKLM	Software\Policies\Microsoft\Windows Defender\MpEngine	MpCloudBlockLevel	2	2
+HKLM	Software\Policies\Microsoft\Windows Defender\Real-Time Protection	DisableIOAVProtection	0	0
+HKLM	Software\Policies\Microsoft\Windows Defender\Real-Time Protection	DisableRealtimeMonitoring	0	0
+HKLM	Software\Policies\Microsoft\Windows Defender\Real-Time Protection	DisableScriptScanning	0	0
+HKLM	Software\Policies\Microsoft\Windows Defender\Scan	DisableRemovableDriveScanning	0	0
+HKLM	Software\Policies\Microsoft\Windows Defender\Spynet	DisableBlockAtFirstSeen	0	0
+HKLM	Software\Policies\Microsoft\Windows Defender\Spynet	SpynetReporting	2	2
+HKLM	Software\Policies\Microsoft\Windows Defender\Spynet	SubmitSamplesConsent	1	1
+HKLM	Software\Policies\Microsoft\Windows Defender\Windows Defender Exploit Guard\ASR	ExploitGuard_ASR_Rules	1	1
+HKLM	Software\Policies\Microsoft\Windows Defender\Windows Defender Exploit Guard\ASR\Rules	26190899-1602-49e8-8b27-eb1d0a1ce869	1	1
+HKLM	Software\Policies\Microsoft\Windows Defender\Windows Defender Exploit Guard\ASR\Rules	3b576869-a4ec-4529-8536-b80a7769e899	1	1
+HKLM	Software\Policies\Microsoft\Windows Defender\Windows Defender Exploit Guard\ASR\Rules	5beb7efe-fd9a-4556-801d-275e5ffc04cc	1	1
+HKLM	Software\Policies\Microsoft\Windows Defender\Windows Defender Exploit Guard\ASR\Rules	75668c1f-73b5-4cf0-bb93-3ecf5cb7cc84	1	1
+HKLM	Software\Policies\Microsoft\Windows Defender\Windows Defender Exploit Guard\ASR\Rules	7674ba52-37eb-4a4f-a9a1-f0f9a1619a2c	1	1
+HKLM	Software\Policies\Microsoft\Windows Defender\Windows Defender Exploit Guard\ASR\Rules	92E97FA1-2EDF-4476-BDD6-9DD0B4DDDC7B	1	1
+HKLM	Software\Policies\Microsoft\Windows Defender\Windows Defender Exploit Guard\ASR\Rules	9e6c4e1f-7d60-472f-ba1a-a39ef669e4b2	1	1
+HKLM	Software\Policies\Microsoft\Windows Defender\Windows Defender Exploit Guard\ASR\Rules	b2b3f03d-6a65-4f7b-a9c7-1c7ef74a9ba4	1	1
+HKLM	Software\Policies\Microsoft\Windows Defender\Windows Defender Exploit Guard\ASR\Rules	be9ba2d9-53ea-4cdc-84e5-9b1eeee46550	1	1
+HKLM	Software\Policies\Microsoft\Windows Defender\Windows Defender Exploit Guard\ASR\Rules	c1db55ab-c21a-4637-bb3f-a12568109d35	1	1
+HKLM	Software\Policies\Microsoft\Windows Defender\Windows Defender Exploit Guard\ASR\Rules	d3e037e1-3eb8-44c8-a917-57927947596d	1	1
+HKLM	Software\Policies\Microsoft\Windows Defender\Windows Defender Exploit Guard\ASR\Rules	d4f940ab-401b-4efc-aadc-ad5f3c50688a	1	1
+HKLM	Software\Policies\Microsoft\Windows Defender\Windows Defender Exploit Guard\ASR\Rules	e6db77e5-3df2-4cf1-b95a-636979351e5b	1	1
+HKLM	Software\Policies\Microsoft\Windows Defender\Windows Defender Exploit Guard\Network Protection	EnableNetworkProtection	1	1
+HKLM	Software\Policies\Microsoft\Windows NT\DNSClient	EnableMulticast	0	0
+HKLM	Software\Policies\Microsoft\Windows NT\Printers\PointAndPrint	RestrictDriverInstallationToAdministrators	1	1
+HKLM	Software\Policies\Microsoft\Windows NT\Rpc	RestrictRemoteClients	1	1
+HKLM	Software\Policies\Microsoft\Windows NT\Terminal Services	DisablePasswordSaving	1	1
+HKLM	Software\Policies\Microsoft\Windows NT\Terminal Services	fDisableCdm	1	1
+HKLM	Software\Policies\Microsoft\Windows NT\Terminal Services	fEncryptRPCTraffic	1	1
+HKLM	Software\Policies\Microsoft\Windows NT\Terminal Services	fPromptForPassword	1	1
+HKLM	Software\Policies\Microsoft\Windows NT\Terminal Services	MinEncryptionLevel	3	3
+HKLM	Software\Policies\Microsoft\Windows\AxInstaller	OnlyUseAXISForActiveXInstall	1	1
+HKLM	Software\Policies\Microsoft\Windows\CredentialsDelegation	AllowProtectedCreds	1	1
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings	CertificateRevocation	1	1
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings	EnableSSL3Fallback	0	0
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings	PreventIgnoreCertErrors	1	1
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings	SecureProtocols	2560	2560
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings	Security_HKLM_only	1	1
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings	Security_options_edit	1	1
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings	Security_zones_map_edit	1	1
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings	WarnOnBadCertRecving	1	1
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Lockdown_Zones\0	1C00	0	0
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Lockdown_Zones\1	1C00	0	0
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Lockdown_Zones\2	1C00	0	0
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Lockdown_Zones\3	2301	0	0
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Lockdown_Zones\4	1C00	0	0
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Lockdown_Zones\4	2301	0	0
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap	UNCAsIntranet	0	0
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\0	1C00	0	0
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\0	270C	0	0
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\1	1201	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\1	1C00	65536	65536
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\1	270C	0	0
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\2	1201	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\2	1C00	65536	65536
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\2	270C	0	0
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	1001	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	1004	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	1201	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	1206	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	1209	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	120b	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	120c	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	1406	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	1407	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	1409	0	0
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	140C	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	1606	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	1607	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	160A	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	1802	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	1804	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	1806	1	1
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	1809	0	0
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	1A00	65536	65536
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	1C00	0	0
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	2001	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	2004	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	2101	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	2102	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	2103	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	2200	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	2301	0	0
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	2402	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	2500	0	0
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	2708	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	2709	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3	270C	0	0
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	1001	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	1004	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	1200	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	1201	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	1206	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	1209	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	120b	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	120c	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	1400	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	1402	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	1405	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	1406	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	1407	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	1409	0	0
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	140C	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	1606	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	1607	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	1608	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	160A	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	1802	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	1803	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	1804	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	1806	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	1809	0	0
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	1A00	196608	196608
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	1C00	0	0
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	2000	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	2001	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	2004	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	2101	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	2102	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	2103	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	2200	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	2301	0	0
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	2402	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	2500	0	0
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	2708	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	2709	3	3
+HKLM	Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4	270C	0	0
+HKLM	SOFTWARE\Policies\Microsoft\Windows\DeviceGuard	ConfigureSystemGuardLaunch	1	1
+HKLM	SOFTWARE\Policies\Microsoft\Windows\DeviceGuard	EnableVirtualizationBasedSecurity	1	1
+HKLM	SOFTWARE\Policies\Microsoft\Windows\DeviceGuard	HVCIMATRequired	1	1
+HKLM	SOFTWARE\Policies\Microsoft\Windows\DeviceGuard	HypervisorEnforcedCodeIntegrity	1	1
+HKLM	SOFTWARE\Policies\Microsoft\Windows\DeviceGuard	LsaCfgFlags	***CONFLICT***	1
+HKLM	SOFTWARE\Policies\Microsoft\Windows\DeviceGuard	RequirePlatformSecurityFeatures	1	1
+HKLM	Software\Policies\Microsoft\Windows\EventLog\Application	MaxSize	32768	32768
+HKLM	Software\Policies\Microsoft\Windows\EventLog\Security	MaxSize	196608	196608
+HKLM	Software\Policies\Microsoft\Windows\EventLog\System	MaxSize	32768	32768
+HKLM	Software\Policies\Microsoft\Windows\Explorer	NoAutoplayfornonVolume	1	1
+HKLM	Software\Policies\Microsoft\Windows\Group Policy\{35378EAC-683F-11D2-A89A-00C04FBBCFA2}	NoBackgroundPolicy	0	0
+HKLM	Software\Policies\Microsoft\Windows\Group Policy\{35378EAC-683F-11D2-A89A-00C04FBBCFA2}	NoGPOListChanges	0	0
+HKLM	Software\Policies\Microsoft\Windows\Installer	AlwaysInstallElevated	0	0
+HKLM	Software\Policies\Microsoft\Windows\Installer	EnableUserControl	0	0
+HKLM	Software\Policies\Microsoft\Windows\Kernel DMA Protection	DeviceEnumerationPolicy	0	0
+HKLM	Software\Policies\Microsoft\Windows\LanmanWorkstation	AllowInsecureGuestAuth	0	0
+HKLM	Software\Policies\Microsoft\Windows\NetworkProvider\HardenedPaths	\\*\NETLOGON	RequireIntegrity=1,RequireMutualAuthentication=1	RequireIntegrity=1,RequireMutualAuthentication=1
+HKLM	Software\Policies\Microsoft\Windows\NetworkProvider\HardenedPaths	\\*\SYSVOL	RequireIntegrity=1,RequireMutualAuthentication=1	RequireIntegrity=1,RequireMutualAuthentication=1
+HKLM	Software\Policies\Microsoft\Windows\Personalization	NoLockScreenCamera	1	1
+HKLM	Software\Policies\Microsoft\Windows\Personalization	NoLockScreenSlideshow	1	1
+HKLM	Software\Policies\Microsoft\Windows\PowerShell\ScriptBlockLogging	EnableScriptBlockInvocationLogging	[[[delete]]]	
+HKLM	Software\Policies\Microsoft\Windows\PowerShell\ScriptBlockLogging	EnableScriptBlockLogging	1	1
+HKLM	Software\Policies\Microsoft\Windows\Safer		[[[create key]]]	
+HKLM	Software\Policies\Microsoft\Windows\SrpV2\Appx	AllowWindows	0	
+HKLM	Software\Policies\Microsoft\Windows\SrpV2\Appx	EnforcementMode	1	
+HKLM	Software\Policies\Microsoft\Windows\SrpV2\Appx\a9e18c21-ff8f-43cf-b9fc-db40eed693ba	Value	<FilePublisherRule Id="a9e18c21-ff8f-43cf-b9fc-db40eed693ba" Name="(Default Rule) All signed packaged apps" Description="Allows members of the Everyone group to run packaged apps that are signed." UserOrGroupSid="S-1-1-0" Action="Allow"><Conditions><FilePublisherCondition PublisherName="*" ProductName="*" BinaryName="*"><BinaryVersionRange LowSection="0.0.0.0" HighSection="*"/></FilePublisherCondition></Conditions></FilePublisherRule>\r\n	
+HKLM	Software\Policies\Microsoft\Windows\SrpV2\Dll	AllowWindows	0	
+HKLM	Software\Policies\Microsoft\Windows\SrpV2\Exe	AllowWindows	0	
+HKLM	Software\Policies\Microsoft\Windows\SrpV2\Exe	EnforcementMode	1	
+HKLM	Software\Policies\Microsoft\Windows\SrpV2\Exe\61bd6501-5227-446f-b233-faffc7620c58	Value	<FilePublisherRule Id="61bd6501-5227-446f-b233-faffc7620c58" Name="Block Google Chrome" Description="" UserOrGroupSid="S-1-1-0" Action="Deny"><Conditions><FilePublisherCondition PublisherName="O=GOOGLE LLC, L=MOUNTAIN VIEW, S=CALIFORNIA, C=US" ProductName="GOOGLE CHROME" BinaryName="CHROME.EXE"><BinaryVersionRange LowSection="*" HighSection="*"/></FilePublisherCondition></Conditions></FilePublisherRule>\r\n	
+HKLM	Software\Policies\Microsoft\Windows\SrpV2\Exe\61cc3c42-eee8-438a-8c78-a80da093d621	Value	<FilePublisherRule Id="61cc3c42-eee8-438a-8c78-a80da093d621" Name="Block Microsoft Edge" Description="" UserOrGroupSid="S-1-1-0" Action="Deny"><Conditions><FilePublisherCondition PublisherName="O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US" ProductName="MICROSOFT EDGE" BinaryName="MSEDGE.EXE"><BinaryVersionRange LowSection="*" HighSection="*"/></FilePublisherCondition></Conditions></FilePublisherRule>\r\n	
+HKLM	Software\Policies\Microsoft\Windows\SrpV2\Exe\6676be6c-419b-41a8-8943-39715b98f77a	Value	<FilePublisherRule Id="6676be6c-419b-41a8-8943-39715b98f77a" Name="Block Mozilla Firefox" Description="" UserOrGroupSid="S-1-1-0" Action="Deny"><Conditions><FilePublisherCondition PublisherName="O=MOZILLA CORPORATION, L=MOUNTAIN VIEW, S=CALIFORNIA, C=US" ProductName="FIREFOX" BinaryName="FIREFOX.EXE"><BinaryVersionRange LowSection="*" HighSection="*"/></FilePublisherCondition></Conditions></FilePublisherRule>\r\n	
+HKLM	Software\Policies\Microsoft\Windows\SrpV2\Exe\881d54fe-3848-4d6a-95fd-42d48ebe60b8	Value	<FilePublisherRule Id="881d54fe-3848-4d6a-95fd-42d48ebe60b8" Name="Block Microsoft Internet Explorer" Description="" UserOrGroupSid="S-1-1-0" Action="Deny"><Conditions><FilePublisherCondition PublisherName="O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US" ProductName="INTERNET EXPLORER" BinaryName="IEXPLORE.EXE"><BinaryVersionRange LowSection="*" HighSection="*"/></FilePublisherCondition></Conditions></FilePublisherRule>\r\n	
+HKLM	Software\Policies\Microsoft\Windows\SrpV2\Exe\921cc481-6e17-4653-8f75-050b80acca20	Value	<FilePathRule Id="921cc481-6e17-4653-8f75-050b80acca20" Name="(Default Rule) All files located in the Program Files folder" Description="Allows members of the Everyone group to run applications that are located in the Program Files folder." UserOrGroupSid="S-1-1-0" Action="Allow"><Conditions><FilePathCondition Path="%PROGRAMFILES%\*"/></Conditions></FilePathRule>\r\n	
+HKLM	Software\Policies\Microsoft\Windows\SrpV2\Exe\a61c8b2c-a319-4cd0-9690-d2177cad7b51	Value	<FilePathRule Id="a61c8b2c-a319-4cd0-9690-d2177cad7b51" Name="(Default Rule) All files located in the Windows folder" Description="Allows members of the Everyone group to run applications that are located in the Windows folder." UserOrGroupSid="S-1-1-0" Action="Allow"><Conditions><FilePathCondition Path="%WINDIR%\*"/></Conditions></FilePathRule>\r\n	
+HKLM	Software\Policies\Microsoft\Windows\SrpV2\Exe\fd686d83-a829-4351-8ff4-27c7de5755d2	Value	<FilePathRule Id="fd686d83-a829-4351-8ff4-27c7de5755d2" Name="(Default Rule) All files" Description="Allows members of the local Administrators group to run all applications." UserOrGroupSid="S-1-5-32-544" Action="Allow"><Conditions><FilePathCondition Path="*"/></Conditions></FilePathRule>\r\n	
+HKLM	Software\Policies\Microsoft\Windows\SrpV2\Msi	AllowWindows	0	
+HKLM	Software\Policies\Microsoft\Windows\SrpV2\Script	AllowWindows	0	
+HKLM	Software\Policies\Microsoft\Windows\System	EnableSmartScreen	1	1
+HKLM	Software\Policies\Microsoft\Windows\System	EnumerateLocalUsers	0	0
+HKLM	Software\Policies\Microsoft\Windows\System	ShellSmartScreenLevel	Block	Block
+HKLM	Software\Policies\Microsoft\Windows\Windows Search	AllowIndexingEncryptedStoresOrItems	0	0
+HKLM	Software\Policies\Microsoft\Windows\WinRM\Client	AllowBasic	0	0
+HKLM	Software\Policies\Microsoft\Windows\WinRM\Client	AllowDigest	0	0
+HKLM	Software\Policies\Microsoft\Windows\WinRM\Client	AllowUnencryptedTraffic	0	0
+HKLM	Software\Policies\Microsoft\Windows\WinRM\Service	AllowBasic	0	0
+HKLM	Software\Policies\Microsoft\Windows\WinRM\Service	AllowUnencryptedTraffic	0	0
+HKLM	Software\Policies\Microsoft\Windows\WinRM\Service	DisableRunAs	1	1
+HKLM	Software\Policies\Microsoft\WindowsFirewall	PolicyVersion	538	538
+HKLM	Software\Policies\Microsoft\WindowsFirewall\DomainProfile	DefaultInboundAction	1	1
+HKLM	Software\Policies\Microsoft\WindowsFirewall\DomainProfile	DefaultOutboundAction	0	0
+HKLM	Software\Policies\Microsoft\WindowsFirewall\DomainProfile	EnableFirewall	1	1
+HKLM	Software\Policies\Microsoft\WindowsFirewall\PrivateProfile	DefaultInboundAction	1	1
+HKLM	Software\Policies\Microsoft\WindowsFirewall\PrivateProfile	DefaultOutboundAction	0	0
+HKLM	Software\Policies\Microsoft\WindowsFirewall\PrivateProfile	EnableFirewall	1	1
+HKLM	Software\Policies\Microsoft\WindowsFirewall\PublicProfile	DefaultInboundAction	1	1
+HKLM	Software\Policies\Microsoft\WindowsFirewall\PublicProfile	DefaultOutboundAction	0	0
+HKLM	Software\Policies\Microsoft\WindowsFirewall\PublicProfile	EnableFirewall	1	1
+HKLM	Software\Policies\Microsoft\WindowsInkWorkspace	AllowWindowsInkWorkspace	1	1
+HKLM	System\CurrentControlSet\Control\Lsa	LimitBlankPasswordUse	1	1
+HKLM	System\CurrentControlSet\Control\Lsa	LmCompatibilityLevel	5	5
+HKLM	System\CurrentControlSet\Control\Lsa	NoLMHash	1	1
+HKLM	System\CurrentControlSet\Control\Lsa	RestrictAnonymous	1	1
+HKLM	System\CurrentControlSet\Control\Lsa	RestrictAnonymousSAM	1	1
+HKLM	System\CurrentControlSet\Control\Lsa	RestrictRemoteSAM	O:BAG:BAD:(A;;RC;;;BA)	O:BAG:BAD:(A;;RC;;;BA)
+HKLM	System\CurrentControlSet\Control\Lsa	SCENoApplyLegacyAuditPolicy	1	1
+HKLM	System\CurrentControlSet\Control\Lsa\MSV1_0	allownullsessionfallback	0	0
+HKLM	System\CurrentControlSet\Control\Lsa\MSV1_0	NTLMMinClientSec	537395200	537395200
+HKLM	System\CurrentControlSet\Control\Lsa\MSV1_0	NTLMMinServerSec	537395200	537395200
+HKLM	SYSTEM\CurrentControlSet\Control\SecurityProviders\WDigest	UseLogonCredential	0	0
+HKLM	System\CurrentControlSet\Control\Session Manager	ProtectionMode	1	1
+HKLM	SYSTEM\CurrentControlSet\Control\Session Manager\kernel	DisableExceptionChainValidation	0	0
+HKLM	SYSTEM\CurrentControlSet\Policies\EarlyLaunch	DriverLoadPolicy	3	3
+HKLM	SYSTEM\CurrentControlSet\Services\LanmanServer\Parameters	requiresecuritysignature	1	1
+HKLM	SYSTEM\CurrentControlSet\Services\LanmanServer\Parameters	RestrictNullSessAccess	1	1
+HKLM	SYSTEM\CurrentControlSet\Services\LanmanServer\Parameters	SMB1	0	0
+HKLM	System\CurrentControlSet\Services\LanmanWorkstation\Parameters	EnablePlainTextPassword	0	0
+HKLM	System\CurrentControlSet\Services\LanmanWorkstation\Parameters	RequireSecuritySignature	1	1
+HKLM	System\CurrentControlSet\Services\LDAP	LDAPClientIntegrity	1	1
+HKLM	SYSTEM\CurrentControlSet\Services\MrxSmb10	Start	4	4
+HKLM	SYSTEM\CurrentControlSet\Services\Netbt\Parameters	NodeType	2	2
+HKLM	SYSTEM\CurrentControlSet\Services\Netbt\Parameters	NoNameReleaseOnDemand	1	1
+HKLM	System\CurrentControlSet\Services\Netlogon\Parameters	requiresignorseal	1	1
+HKLM	System\CurrentControlSet\Services\Netlogon\Parameters	requirestrongkey	1	1
+HKLM	System\CurrentControlSet\Services\Netlogon\Parameters	sealsecurechannel	1	1
+HKLM	System\CurrentControlSet\Services\Netlogon\Parameters	signsecurechannel	1	1
+HKLM	System\CurrentControlSet\Services\NTDS\Parameters	LdapEnforceChannelBinding	2	
+HKLM	System\CurrentControlSet\Services\NTDS\Parameters	LDAPServerIntegrity	2	
+HKLM	SYSTEM\CurrentControlSet\Services\Tcpip\Parameters	DisableIPSourceRouting	2	2
+HKLM	SYSTEM\CurrentControlSet\Services\Tcpip\Parameters	EnableICMPRedirect	0	0
+HKLM	SYSTEM\CurrentControlSet\Services\Tcpip6\Parameters	DisableIPSourceRouting	2	2
+Security Template	Privilege Rights	SeBackupPrivilege	*S-1-5-32-544	*S-1-5-32-544
+Security Template	Privilege Rights	SeCreateGlobalPrivilege	*S-1-5-19,*S-1-5-20,*S-1-5-32-544,*S-1-5-6	*S-1-5-19,*S-1-5-20,*S-1-5-32-544,*S-1-5-6
+Security Template	Privilege Rights	SeCreatePagefilePrivilege	*S-1-5-32-544	*S-1-5-32-544
+Security Template	Privilege Rights	SeCreatePermanentPrivilege		
+Security Template	Privilege Rights	SeCreateTokenPrivilege		
+Security Template	Privilege Rights	SeDebugPrivilege	*S-1-5-32-544	*S-1-5-32-544
+Security Template	Privilege Rights	SeDenyNetworkLogonRight	*S-1-5-114	
+Security Template	Privilege Rights	SeDenyRemoteInteractiveLogonRight	*S-1-5-113	
+Security Template	Privilege Rights	SeEnableDelegationPrivilege	***CONFLICT***	
+Security Template	Privilege Rights	SeImpersonatePrivilege	*S-1-5-19,*S-1-5-20,*S-1-5-32-544,*S-1-5-6	*S-1-5-19,*S-1-5-20,*S-1-5-32-544,*S-1-5-6
+Security Template	Privilege Rights	SeInteractiveLogonRight	*S-1-5-32-544	*S-1-5-32-544
+Security Template	Privilege Rights	SeLoadDriverPrivilege	*S-1-5-32-544	*S-1-5-32-544
+Security Template	Privilege Rights	SeLockMemoryPrivilege		
+Security Template	Privilege Rights	SeManageVolumePrivilege	*S-1-5-32-544	*S-1-5-32-544
+Security Template	Privilege Rights	SeNetworkLogonRight	***CONFLICT***	*S-1-5-11,*S-1-5-32-544
+Security Template	Privilege Rights	SeProfileSingleProcessPrivilege	*S-1-5-32-544	*S-1-5-32-544
+Security Template	Privilege Rights	SeRemoteInteractiveLogonRight	*S-1-5-32-544	*S-1-5-32-544,*S-1-5-32-555
+Security Template	Privilege Rights	SeRemoteShutdownPrivilege	*S-1-5-32-544	*S-1-5-32-544
+Security Template	Privilege Rights	SeRestorePrivilege	*S-1-5-32-544	*S-1-5-32-544
+Security Template	Privilege Rights	SeSecurityPrivilege	*S-1-5-32-544	*S-1-5-32-544
+Security Template	Privilege Rights	SeSystemEnvironmentPrivilege	*S-1-5-32-544	*S-1-5-32-544
+Security Template	Privilege Rights	SeTakeOwnershipPrivilege	*S-1-5-32-544	*S-1-5-32-544
+Security Template	Privilege Rights	SeTcbPrivilege		
+Security Template	Privilege Rights	SeTrustedCredManAccessPrivilege		
+Security Template	Service General Setting	"AppIDSvc"	2,""	3,""
+Security Template	System Access	ClearTextPassword	0	0
+Security Template	System Access	LockoutBadCount	10	10
+Security Template	System Access	LockoutDuration	15	15
+Security Template	System Access	LSAAnonymousNameLookup	0	0
+Security Template	System Access	MinimumPasswordLength	14	14
+Security Template	System Access	PasswordComplexity	1	1
+Security Template	System Access	PasswordHistorySize	24	24
+Security Template	System Access	ResetLockoutCount	15	15

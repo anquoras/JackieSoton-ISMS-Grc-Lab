@@ -3,6 +3,10 @@ env.local.md
 *.local.md
 .env
 
+# Raw control-evidence exports hold real tenant object IDs; keep local only, never commit.
+# Only sanitised evidence (placeholders instead of real GUIDs) is committed.
+evidence/*RAW*
+
 # Local-only working files, never pushed to GitHub.
 CLAUDE.md
 RULES.md

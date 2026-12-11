@@ -14,6 +14,24 @@ The subject is JackieSoton Logistics Ltd, a fictional Southampton-based road fre
 
 ISO/IEC 27001:2022 · NIST CSF 2.0 · UK NIS (NCSC Cyber Assessment Framework) · Cyber Essentials v3.3
 
+## Technologies and tooling
+
+- Identity is built on Microsoft Entra ID P2, using Conditional Access, Privileged Identity Management and Identity Protection.
+- Endpoints are managed with Microsoft Intune security baselines, device compliance policies and EDR onboarding, while the Windows Server baseline is applied through the Microsoft Security Compliance Toolkit with LGPO and measured with Policy Analyzer.
+- Detection runs in Microsoft Defender XDR and Microsoft Sentinel, with scheduled analytics rules written in KQL, a break-glass watchlist, a custom monitoring workbook, and an automation rule that drives a Logic Apps notification playbook.
+- The platform sits on Microsoft Azure, spanning the subscription and resource group, Windows Server 2022 and Windows 11 virtual machines, virtual networks, disk snapshots for rollback, role-based access control and a Cost Management budget.
+- Administration and evidence collection use PowerShell, Microsoft Graph PowerShell and the Azure CLI.
+- Supporting tooling includes draw.io for the data-flow diagrams and Git with GitHub for version control.
+
+## Skills demonstrated
+
+- Detection engineering end to end, from connector onboarding and coverage validation through KQL analytics rules, entity mapping and MITRE ATT&CK tagging to SOAR automation.
+- Identity and access hardening on Zero Trust lines, including just-in-time privileged access and risk-based Conditional Access.
+- Endpoint hardening against recognised baselines with before-and-after measurement and documented residual-risk acceptance.
+- Information security governance to ISO 27001, including STRIDE threat modelling, a scored risk register, a treatment plan and a Statement of Applicability.
+- Multi-framework assurance, mapping one control set across ISO 27001, NIST CSF 2.0, the NCSC CAF and Cyber Essentials.
+- Incident response, business impact analysis and continuity planning exercised against the live environment.
+
 ## How the work is structured: four layers
 
 The project runs as four layers. Layer B is the technical build; layers A, C and D are the GRC wrapper around it.
@@ -39,7 +57,6 @@ The project runs as four layers. Layer B is the technical build; layers A, C and
 ├── 04-assure/                # NIST CSF, NIS CAF, Cyber Essentials, ISO 27001 SoA, audit, CAPA
 ├── 05-reporting/             # Dashboard, executive summary, readiness report, CV entry
 ├── evidence/                 # Sanitised screenshots and logs
-├── Activities_Tracking.md    # Session-by-session progress log
 └── README.md
 ```
 
@@ -51,4 +68,4 @@ All evidence is real and never invented. Screenshots and logs are sanitised befo
 
 ## Status
 
-Work in progress. The environment is provisioned and Layer A is under way. Session-by-session progress and the next open tasks are tracked in [Activities_Tracking.md](Activities_Tracking.md).
+Work in progress. The environment is fully provisioned. Layer A (Govern) is complete, and Layer B (Build) is largely complete: Entra identity hardening, Windows endpoint hardening and the Defender XDR plus Sentinel detection stack are built and producing real evidence. Detection validation by attack simulation, and Layers C and D, remain.

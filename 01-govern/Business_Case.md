@@ -15,7 +15,7 @@
 | Sponsor | Managing Director |
 | Date issued | 2026-11-23 |
 | Next review | 2027-11-23 (annual) |
-| Related documents | Company_Profile.md (GOV-CP-001), ISMS_Scope_Statement (GOV-SC-001, Day 2) |
+| Related documents | Company_Profile.md (GOV-CP-001), ISMS_Scope_Statement (GOV-SC-001) |
 
 ## 1. Executive summary
 
@@ -61,7 +61,7 @@ The company should proceed with Option 4. The recommendation reflects that the h
 
 ## 7. Scope summary
 
-The ISMS covers the company's Microsoft identity and productivity environment, its Azure-hosted infrastructure and security tooling, its Windows endpoints, and the core business processes of transport dispatch, customs clearance, warehouse fulfilment and invoicing. The authoritative scope statement, including boundaries, exclusions and interfaces, is produced on Day 2 as a separate document (GOV-SC-001). This business case commits to that scope at a summary level only.
+The ISMS covers the company's Microsoft identity and productivity environment, its Azure-hosted infrastructure and security tooling, its Windows endpoints, and the core business processes of transport dispatch, customs clearance, warehouse fulfilment and invoicing. The authoritative scope statement, including boundaries, exclusions and interfaces, is produced as a separate document (GOV-SC-001). This business case commits to that scope at a summary level only.
 
 ## 8. Benefits
 
@@ -87,7 +87,7 @@ No material new capital expenditure is required to deliver the recommended optio
 
 The initiative itself carries delivery risks that are managed as follows.
 
-- Scope creep is managed by fixing the scope statement on Day 2 and treating changes formally.
+- Scope creep is managed by fixing the scope statement and treating changes formally.
 - Resource constraint, given a single internal function, is managed by sequencing the work in layers and using the managed-service provider for support.
 - Evidence integrity is protected by using only real control evidence, such as actual CIS-CAT scores and live detections, and never invented figures.
 - Cost overrun on Azure is managed by deallocating idle virtual machines, staying within the credit, and keeping the budget alert active.
@@ -112,7 +112,7 @@ The initiative is governed through defined accountabilities.
 - The Operations, Finance and Commercial Directors act as interested parties and asset owners for their functions.
 - The managed-service provider supports technical implementation under the direction of the internal function.
 
-A formal interested-parties register is produced on Day 2.
+A formal interested-parties register is produced separately.
 
 ## 13. Recommendation and approval
 

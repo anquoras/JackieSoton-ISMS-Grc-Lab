@@ -1,0 +1,55 @@
+[
+    {
+        "_comment": "SANITISED. Real tenant object IDs replaced with placeholders. Break-glass group GUID shown as bbbb... (grp-sec-BreakGlass); direct user exclusion on CA06 shown as 4444... (a break-glass account, confirmed, same placeholder as pim-active-assignments-SANITISED.json; redundant with the group exclusion and harmless). Policy object IDs replaced. Structure trimmed to the meaningful fields; null/empty collections omitted for readability.",
+        "DisplayName": "CA06 - High user risk requires secure password change",
+        "Id": "SANITISED-CA06-POLICY-ID",
+        "State": "enabledForReportingButNotEnforced",
+        "CreatedDateTime": "/Date(1796419198945)/",
+        "ModifiedDateTime": "/Date(1796419738379)/",
+        "Conditions": {
+            "Applications": { "IncludeApplications": ["All"] },
+            "ClientAppTypes": ["all"],
+            "UserRiskLevels": ["high"],
+            "SignInRiskLevels": [],
+            "Users": {
+                "IncludeUsers": ["All"],
+                "ExcludeGroups": ["bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb"],
+                "ExcludeUsers": ["44444444-4444-4444-4444-444444444444"]
+            }
+        },
+        "GrantControls": {
+            "Operator": "AND",
+            "BuiltInControls": ["mfa", "passwordChange"]
+        },
+        "SessionControls": {
+            "SignInFrequency": {
+                "AuthenticationType": "primaryAndSecondaryAuthentication",
+                "FrequencyInterval": "everyTime",
+                "IsEnabled": true
+            }
+        }
+    },
+    {
+        "DisplayName": "CA07 - Risky sign-in requires MFA",
+        "Id": "SANITISED-CA07-POLICY-ID",
+        "State": "enabledForReportingButNotEnforced",
+        "CreatedDateTime": "/Date(1796419212958)/",
+        "ModifiedDateTime": null,
+        "Conditions": {
+            "Applications": { "IncludeApplications": ["All"] },
+            "ClientAppTypes": ["all"],
+            "UserRiskLevels": [],
+            "SignInRiskLevels": ["high", "medium"],
+            "Users": {
+                "IncludeUsers": ["All"],
+                "ExcludeGroups": ["bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb"],
+                "ExcludeUsers": []
+            }
+        },
+        "GrantControls": {
+            "Operator": "OR",
+            "BuiltInControls": ["mfa"]
+        },
+        "SessionControls": {}
+    }
+]
