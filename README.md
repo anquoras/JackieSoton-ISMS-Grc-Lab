@@ -68,4 +68,11 @@ All evidence is real and never invented. Screenshots and logs are sanitised befo
 
 ## Status
 
-Work in progress. The environment is fully provisioned. Layer A (Govern) is complete, and Layer B (Build) is largely complete: Entra identity hardening, Windows endpoint hardening and the Defender XDR plus Sentinel detection stack are built and producing real evidence. Detection validation by attack simulation, and Layers C and D, remain.
+All four layers are complete. The environment was fully provisioned, hardened and monitored, and the controls were tested with real evidence.
+
+- Layer A, Govern: complete. Business case, ISMS scope, risk methodology, asset register, STRIDE threat model, a scored 30-risk register, a treatment plan and an eight-policy suite.
+- Layer B, Build: complete and validated live. Entra identity hardening, Windows Server and Windows 11 hardening with measured before-and-after baseline compliance, and a Defender XDR plus Sentinel detection stack of six analytics rules, a workbook and a response playbook, proven end to end by a controlled attack simulation. Every control carries a control-test record.
+- Layer C, Operate and respond: complete. A real worked Sentinel incident, a business impact analysis, continuity and disaster-recovery plans, and an ICO breach-notification tabletop.
+- Layer D, Assure and report: complete. Mappings to NIST CSF 2.0, the NCSC CAF and Cyber Essentials v3.3, a Statement of Applicability across all 93 Annex A controls and a Clause 4 to 10 gap assessment, a mock internal audit, a corrective-action register with Five Whys root-cause analysis, a risk-control-evidence traceability matrix, and a KPI and KRI dashboard, an executive summary and a certification-readiness report in [05-reporting/](05-reporting/).
+
+The mock internal audit assessed the ISMS honestly: a strong, well-evidenced control core, with the remaining work concentrated in the management cycles and a short list of controls (awareness, backup testing, data-sharing restriction and data loss prevention, and supplier assurance), all carried with owners and due dates in the corrective-action register. The organisation is assessed as not yet ready for a certification audit, with a short and defined path to readiness. A mock internal audit is not ISO 27001 certification.
