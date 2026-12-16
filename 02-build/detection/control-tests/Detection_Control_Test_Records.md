@@ -7,14 +7,14 @@
 | Field | Value |
 | --- | --- |
 | Document title | Detection Control-Test Records: JackieSoton Logistics Ltd |
-| Reference | CTR-DET-001 |
-| Version | 1.0 |
-| Status | Executed (recorded from the live run on 2026-12-10) |
+| Reference | CTR-DET-001 to CTR-DET-002 |
+| Version | 1.3 |
+| Status | CTR-DET-001 executed (live run 2026-12-10); CTR-DET-002 executed 2026-12-13 to 2026-12-14 (all six rules AR-01 to AR-06 Pass with the playbook confirmed end to end) |
 | Classification | Internal |
 | Owner | ISMS Project Lead |
 | Date issued | 2026-12-10 |
 | Next review | On re-test or significant change |
-| Related documents | Defender_Sentinel_Onboarding_Runbook.md (BLD-DET-001), Risk_Register.md (GOV-RR-001), Risk_Treatment_Plan.md (GOV-RTP-001), Asset_Register.md (GOV-AR-001), Threat_Model.md (GOV-TM-001), Secure Configuration control-test records (CTR-CFG-001 to 002), Identity control-test records (CTR-IAM-001 to 008), Statement of Applicability |
+| Related documents | Defender_Sentinel_Onboarding_Runbook.md (BLD-DET-001), Analytics_Rules_Workbook_Playbook_Runbook.md (BLD-DET-002), Attack_Simulation_Runbook.md (BLD-SIM-001), Risk_Register.md (GOV-RR-001), Risk_Treatment_Plan.md (GOV-RTP-001), Asset_Register.md (GOV-AR-001), Threat_Model.md (GOV-TM-001), Secure Configuration control-test records (CTR-CFG-001 to 002), Identity control-test records (CTR-IAM-001 to 008), Statement of Applicability |
 
 ## 1. Purpose and how to use these records
 
@@ -37,6 +37,7 @@ Evidence is sanitised before it is committed: tenant, subscription and workspace
 | Record | Control tested | Source runbook | Risks | Annex A | Verdict |
 | --- | --- | --- | --- | --- | --- |
 | CTR-DET-001 | Both endpoints onboarded to Defender for Endpoint, and endpoint, identity and Microsoft 365 telemetry centralised in the Sentinel workspace with protected retention | BLD-DET-001 | R-07, R-15, R-10 (supports R-01, R-20) | A.8.7, A.8.1, A.8.15, A.8.16, A.5.28 | Pass |
+| CTR-DET-002 | Six custom Sentinel analytics rules (AR-01 to AR-06) each raise an actionable incident on a controlled attack simulation, and the notification and enrichment playbook fires on those incidents | BLD-DET-002, BLD-SIM-001 | R-01, R-02, R-07, R-10, R-15, R-18, R-20, R-25, R-29 | A.8.16, A.8.15, A.8.7, A.8.5, A.5.25, A.5.26 | Pass (all six rules AR-01 to AR-06 raised actionable incidents with the playbook confirmed end to end, 2026-12-13 to 2026-12-14) |
 
 ---
 
@@ -100,3 +101,62 @@ The screenshots carry no tenant, subscription, workspace, OrgId, device or IP id
 Verdict. Pass. Both endpoints are onboarded to Defender for Endpoint and reporting, the jackie-sentinel workspace centralises endpoint, identity and Microsoft 365 telemetry with its own retention under the unified Defender portal, and the coverage query evidences live data in every connected endpoint and identity table, with the three empty tables explained. The Defender for Servers deviation, the Entra connector display quirk and the Microsoft 365 transient error are recorded and do not affect the control outcome.
 
 Notes. The end-to-end test-alert validation (BLD-DET-001 §10) and the custom analytics rules are deferred to the analytics and attack-simulation phase and will be recorded in CTR-DET-002, which will cover the SecurityAlert and SecurityIncident path that is empty here by design. Two cost-bearing items keep charging after the VMs are deallocated and are tracked for shutdown before the credit window ends: the Sentinel workspace (free trial to 2027-01-09, billable after) and any later Defender for Servers plan if it is turned on. If the daily cap is reached during the later simulation, raise it temporarily so that day's evidence is complete.
+
+---
+
+## CTR-DET-002: analytics rules validated by attack simulation
+
+| Field | Value |
+| --- | --- |
+| Control objective | Each of the six custom Sentinel analytics rules (AR-01 to AR-06) raises an actionable incident on a controlled, benign attack simulation of the behaviour it is designed to catch, the incident carries mapped entities, and the notification and enrichment playbook fires on it, so that the detection and response path is proven end to end rather than only built. |
+| Control reference | BLD-DET-002 (six scheduled analytics rules, the JSL Lab Detection Overview workbook, and the JSL-Notify-Enrich playbook with its automation rule); BLD-SIM-001 (the attack simulation that produces the positive test cases) |
+| Risks treated | R-01, R-02 (identity attack and takeover), R-07, R-15, R-18, R-25 (endpoint malware, ransomware and exploitation behaviour), R-10 (logging tampering), R-20 (token theft), R-29 (emergency-access misuse) |
+| Annex A | A.8.16 Monitoring activities, A.8.15 Logging, A.8.7 Protection against malware, A.8.5 Secure authentication, A.5.25 Assessment and decision on events, A.5.26 Response to information security incidents |
+| Framework references | NIST CSF 2.0 DE.CM-01, DE.AE-02, DE.AE-03, RS.AN-03; UK NIS CAF C1 and C2 (security monitoring, proactive discovery); Cyber Essentials v3.3 malware protection |
+| Tester | Environment owner (operator) |
+| Date executed | 2026-12-13 to 2026-12-14 (AR-02 to AR-06 on 2026-12-13; AR-01 confirmed on 2026-12-14 after an interactive-sign-in retest) |
+
+Preconditions. The six analytics rules AR-01 to AR-06 are Enabled, the BreakGlassAccounts watchlist exists, and the automation rule JSL-Run-Notify-on-Detection is on with the playbook JSL-Notify-Enrich attached (BLD-DET-002). CLIENT01 is started, compliant and onboarded, with Microsoft Defender Antivirus active and the BLD-CFG-003 ASR policy in Audit. The Sentinel daily cap and the free-trial end date are checked, and the cap is raised for the day if the evidence would otherwise be truncated.
+
+Method. Run the controlled simulation in BLD-SIM-001: a password-spray sequence of failed sign-ins (S1 for AR-01), an impossible-travel pair of successful sign-ins (S2 for AR-02), an event-log-clear or shadow-copy-delete command with no real effect (S3 for AR-03), an encoded hidden-window PowerShell that only prints a string (S4 for AR-04), a single deliberate break-glass sign-in (S5 for AR-05), and an attempt to add a Defender exclusion that Tamper Protection is expected to block (S6 for AR-06). Record the UTC time of each. After the rules run, triage each incident, confirm the playbook wrote its enrichment comment and sent the operator notification, and capture the ASR audit telemetry (S7) for the BLD-CFG-003 observation window.
+
+Expected result. Each rule raises its expected incident within one run cycle (AR-05 within fifteen minutes, AR-01, AR-03, AR-04 and AR-06 within an hour, AR-02 within three hours), with the mapped entities resolved and the key custom details shown. The automation rule runs the playbook for the six JSL rules only; the operator receives the notification and each incident gains the enrichment comment. Tamper Protection blocks the S6 exclusion while AR-06 still fires on the attempt. The break-glass incident is resolved as expected scheduled-test activity.
+
+Actual result. The simulation was run on 2026-12-13, and the final rule (AR-01) was confirmed on 2026-12-14. All six rules (AR-01 to AR-06) raised their expected incidents, each with the correct name, severity and tactic, and with their entities resolved. The notification and enrichment playbook was confirmed to fire end to end.
+
+AR-01 took an extra diagnostic step worth recording. The first trigger used a scripted resource owner password credential (ROPC) sequence of wrong-password attempts; only five of the twelve attempts were logged, all at the source-IP level with an empty UserPrincipalName (Entra does not populate the account on a failed credential grant), which is below the rule's failure threshold of ten, so the rule correctly did not fire. This is a genuine detection-engineering observation: ROPC credential-grant failures log thinly and without the account, so they are a poor positive test for a volume-and-distinct-accounts rule. The retest used interactive failed sign-ins, which populate the account and the source, and AR-01 then raised incident 103 (Medium, Credential Access) with the Account and IP entities resolved, confirming the rule.
+
+The impossible-travel technique (S2) was executed without a VPN by using the Azure virtual machines as a second geography: tu.office1 signed in successfully from the owner's United Kingdom connection and again from a browser running inside a Sweden Central VM over RDP, so Entra recorded two successful sign-ins about one minute apart from the United Kingdom (IP 145.40.151.164) and Sweden (IP 135.116.17.92), an implied speed far above the 800 km/h threshold. This removed the need for the validated-by-design fallback.
+
+The playbook path was confirmed on the AR-02 incident: the incident carried an enrichment comment written by JSL-Notify-Enrich (a Last comment holding the incident link) and the operator received the notification email. The automation rule JSL-Run-Notify-on-Detection runs on every incident whose name contains JSL, so the same enrichment applies across the rules. This closes the end-to-end test-alert item deferred from CTR-DET-001 (the SecurityAlert and SecurityIncident path, with notification).
+
+Two findings strengthen the endpoint result. First, the S4 encoded PowerShell was caught both by the custom rule AR-04 and independently by the native Microsoft Defender for Endpoint detection "Suspicious PowerShell download or encoded command" (EDR product), giving two detections of one behaviour (defence in depth). Second, for S6 the Defender-exclusion attempt was detected by AR-06 while the change itself was prevented by two controls: Tamper Protection was enabled (IsTamperProtected True), and the baseline hides the exclusion list from local administrators (Get-MpPreference returned "Administrators are not allowed to view exclusions"), so an attacker with local administrator rights can neither add nor enumerate exclusions. The detection fired on the attempt regardless, because the process command line is recorded in DeviceProcessEvents.
+
+Per-rule result (from the run).
+
+| Rule | Technique | Incident raised | Entities resolved | Playbook fired | Verdict |
+| --- | --- | --- | --- | --- | --- |
+| AR-01 | S1 failed-sign-in volume (ROPC first, then interactive) | Yes, Medium, "JSL Entra password spray and brute force" (incident 103) | Account and IP (source of the failed sign-ins) | Yes (JSL automation rule) | Pass |
+| AR-02 | S2 impossible travel | Yes, Medium, "JSL impossible travel on successful sign-in" | Account tu.office1, IP (United Kingdom and Sweden) | Yes (enrichment comment and operator email) | Pass |
+| AR-03 | S3 shadow-copy delete command (no effect) | Yes, High, "JSL security hardening or logging tampering" | Host client01 | Yes (JSL automation rule) | Pass |
+| AR-04 | S4 encoded hidden-window PowerShell | Yes, Medium, "JSL suspicious PowerShell execution", plus a parallel Defender EDR detection | Host client01 | Yes | Pass |
+| AR-05 | S5 break-glass sign-in | Yes, High, "JSL break-glass account sign-in" | Account break-glass (watchlist match) | Yes | Pass |
+| AR-06 | S6 Defender exclusion attempt | Yes, High, "JSL Microsoft Defender tampering" (incident 96) | Host client01, Process powershell.exe with the Add-MpPreference command line, Account labadmin | Yes | Pass |
+
+Because the rules run on their schedules and fire on each run while the triggering data is in the lookback, several rules produced more than one incident across successive runs; one representative incident per rule is recorded here, and the duplicates are resolved as the same simulation.
+
+Evidence. A minimal set is retained, sanitised before commit (IP addresses, the test-account, admin and break-glass UPNs, and device identifiers masked; the ASR rule GUIDs are public constants and kept). The detailed per-rule outcomes are evidenced by the result table above; these three captures carry the proof that matters most, the rules firing and the response path closing end to end.
+
+- [sim_incident_queue.png](../../../images/sim_incident_queue.png): the Incidents queue filtered to JSL, showing the six rules each raised an incident.
+- [sim_AR02_incident.png](../../../images/sim_AR02_incident.png): the AR-02 incident opened, showing the Account and IP entities and the JSL-Notify-Enrich enrichment comment.
+- [sim_playbook_email.png](../../../images/sim_playbook_email.png): the operator notification email, evidencing the end-to-end response path and closing the test alert deferred from CTR-DET-001.
+
+Verdict. Pass. Each of the six rules AR-01 to AR-06 raised an actionable incident on its simulated trigger with entities resolved and the response playbook firing, and the end-to-end notification path (comment plus operator email) is proven on the AR-02 incident. No Fail was observed. AR-01 required a retest after the first (ROPC) trigger logged below the threshold with no account, which is recorded as a detection-engineering observation rather than a rule failure, since the rule behaved correctly on the data it received and then fired on a proper interactive trigger.
+
+Notes. This record closes the end-to-end test-alert item deferred from CTR-DET-001. The AR-06 defence-in-depth finding (Tamper Protection plus hidden exclusions) and the AR-04 double detection (custom rule plus native EDR) are recorded as positive security outcomes. Two tuning observations are carried to BLD-DET-002: AR-01 should use a lookback wider than its run frequency to tolerate sign-in ingestion latency, and interactive failed sign-ins (not ROPC) are the reliable positive test for it, because ROPC credential-grant failures log thinly and without the account. The ASR audit telemetry (S7) feeds the BLD-CFG-003 observation window and the later promotion of the safe ASR rules from Audit to Block.
+
+---
+
+## 4. Completion and handoff
+
+CTR-DET-001 records a Pass for the onboarding and centralised-logging foundation, and CTR-DET-002 records a Pass for the detection and response layer: all six analytics rules AR-01 to AR-06 raised actionable incidents on the Day 12 attack simulation (BLD-SIM-001) with the response playbook confirmed end to end, over 2026-12-13 to 2026-12-14. Together they evidence the detection controls for the Statement of Applicability (A.8.16, A.8.15, A.8.7, A.8.5, A.5.25, A.5.26, A.5.28), the risk register residual-score review for the monitored risks, the mock internal audit, and the risk, control and evidence traceability matrix. No Fail or Partial verdict arose; the AR-01 retest and the two tuning observations (lookback versus ingestion latency, and interactive rather than ROPC failures as the positive test) are carried into BLD-DET-002, and the AR-06 and AR-04 defence-in-depth findings are recorded as positive outcomes.

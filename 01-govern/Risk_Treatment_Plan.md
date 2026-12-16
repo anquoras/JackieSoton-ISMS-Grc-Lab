@@ -47,8 +47,10 @@ Hardens the endpoints and reduces the malware and exploitation surface. Defender
 
 | Risks | Selected controls | Annex A | Owner | Target date | Status | Target residual |
 | --- | --- | --- | --- | --- | --- | --- |
-| R-07, R-15 | Microsoft Defender for Endpoint, attack surface reduction, controlled folder access, device management through Intune | A.8.7, A.8.1 | ISMS Project Lead | 2027-02-15 | In progress | Medium |
-| R-18, R-25 | Technical vulnerability management, patch baselines, CIS endpoint hardening with before and after CIS-CAT evidence, secure configuration management | A.8.8, A.8.9 | ISMS Project Lead | 2027-02-15 | Planned | Low to Medium |
+| R-07, R-15 | Microsoft Defender for Endpoint, attack surface reduction, controlled folder access, device management through Intune | A.8.7, A.8.1 | ISMS Project Lead | 2027-02-15 | Implemented (Audit) | Medium |
+| R-18, R-25 | Technical vulnerability management, patch baselines, CIS endpoint hardening with before and after CIS-CAT evidence, secure configuration management | A.8.8, A.8.9 | ISMS Project Lead | 2027-02-15 | Implemented | Low to Medium |
+
+The R-07 and R-15 attack surface reduction and controlled folder access line is implemented on CLIENT01 under BLD-CFG-003 (dedicated Intune Endpoint security ASR policy, deployed 2026-12-13, verified on the device with evidence in CTR-CFG-002). The rules are in Audit across the Day 12 observation window and the higher-value rules are promoted to Block afterwards, at which point the status becomes Implemented (Block) and the residual is re-scored. The R-18 and R-25 secure configuration line is implemented through the SRV01 and CLIENT01 baselines (BLD-CFG-001 Pass, BLD-CFG-002 CTR-CFG-002 Pass), using Microsoft Policy Analyzer against the Microsoft Security Baseline in place of CIS-CAT (the reason is recorded in BLD-CFG-001 §2).
 
 ### 3.3 Logging, monitoring and detection
 
