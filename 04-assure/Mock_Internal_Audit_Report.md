@@ -8,8 +8,8 @@
 | --- | --- |
 | Document title | Mock Internal Audit Report: JackieSoton Logistics Ltd ISMS |
 | Reference | ASR-AUD-001 |
-| Version | 1.0 |
-| Status | Issued (simulated internal audit) |
+| Version | 1.1 |
+| Status | Issued (simulated internal audit); follow-up note added 2026-12-17, see section 12 |
 | Classification | Internal |
 | Lead auditor | ISMS Project Lead (self-audit, see independence statement) |
 | Audit date | 2026-12-16 |
@@ -187,3 +187,11 @@ The following evidence was examined during the audit. All items are real project
 ## 11. Maintenance
 
 This report is retained as a record of the ISMS (A.5.33) and as an input to the management review. The audit programme, once established, will set the frequency and scope of subsequent audits on a risk basis. This report holds no real tenant, subscription or object identifiers.
+
+## 12. Follow-up note (2026-12-17)
+
+This note records progress against the findings after the audit was issued. The findings in sections 5 and 6 are preserved as the point-in-time record of 2026-12-16 and are not restated.
+
+The major nonconformity NC-01 (the performance-evaluation and improvement cycle not established) has been addressed in its first cycle. The internal audit programme has been published (ASR-IAP-001), setting an annual full audit and a half-year interim audit with an independent or external auditor for the 2027-12 pre-certification audit. The first management review has been held (ASR-MRM-001) with the full clause 9.3.2 inputs and 9.3.3 outputs, and it set the review cadence, adopted the KPI and KRI dashboard as the measurement framework and set the first measurable objectives (which also addresses OBS-04). The corrective-action process (ASR-CAPA-001) is operating.
+
+On this basis the three structural elements of NC-01 now exist and have each run once. The corresponding corrective action CA-001 has been moved from Open to In progress rather than Closed, because clause 9.2 and clause 9.3 require audits and reviews at planned intervals, and a single instance does not yet demonstrate a recurring cadence. Closure of NC-01 is targeted at the second cycle (the 2027-06 interim audit and the second management review), at which the follow-up audit will verify both recurrence and the closure of the other findings. The Clause 4 to 10 gap assessment has been updated accordingly, moving clauses 9.2 and 9.3 from Gap to Partial.

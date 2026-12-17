@@ -8,13 +8,13 @@
 | --- | --- |
 | Document title | Corrective Action Register: JackieSoton Logistics Ltd ISMS |
 | Reference | ASR-CAPA-001 |
-| Version | 1.0 |
+| Version | 1.1 |
 | Status | Live register (simulated ISMS) |
 | Classification | Internal |
 | Owner | ISMS Project Lead |
-| Date issued | 2026-12-16 |
+| Date issued | 2026-12-16 (v1.1 updated 2026-12-17 after the first management review) |
 | Next review | Reviewed at each management review and when any action falls due |
-| Related documents | Mock_Internal_Audit_Report.md (ASR-AUD-001), ISO27001_Clause_4-10_Gap_Assessment.md (ASR-GAP-001), Statement_of_Applicability.md (ASR-SOA-001), Risk_Register.md (GOV-RR-001), Risk_Treatment_Plan.md (GOV-RTP-001), IR-001, TT-ICO-001, BCP-DR-001, the CTR records |
+| Related documents | Mock_Internal_Audit_Report.md (ASR-AUD-001), Management_Review_Minutes.md (ASR-MRM-001), Internal_Audit_Programme.md (ASR-IAP-001), ISO27001_Clause_4-10_Gap_Assessment.md (ASR-GAP-001), Statement_of_Applicability.md (ASR-SOA-001), Risk_Register.md (GOV-RR-001), Risk_Treatment_Plan.md (GOV-RTP-001), IR-001, TT-ICO-001, BCP-DR-001, the CTR records |
 
 ## 1. Purpose
 
@@ -30,8 +30,8 @@ A correction is the immediate action that fixes the specific instance. A correct
 
 | Status | Count | References |
 | --- | --- | --- |
-| Open | 8 | CA-001, CA-002, CA-003, CA-004, CA-005, CA-008, CA-009, CA-011 |
-| In progress | 2 | CA-007, CA-010 |
+| Open | 7 | CA-002, CA-003, CA-004, CA-005, CA-008, CA-009, CA-011 |
+| In progress | 3 | CA-001, CA-007, CA-010 |
 | Accepted | 1 | CA-012 |
 | Closed | 3 | CA-006, CA-013, CA-014 |
 | Total | 14 | |
@@ -50,14 +50,14 @@ The owners below are the simulated role holders named in the risk register and p
 | --- | --- |
 | Source | ASR-AUD-001 NC-01; ASR-GAP-001 clauses 9.2, 9.3, 10.2 |
 | Nonconformity | No operating internal audit programme, management review or corrective-action process |
-| Correction | This audit (ASR-AUD-001) is the first internal audit; this register is created as the corrective-action process |
+| Correction | This audit (ASR-AUD-001) is the first internal audit; this register is created as the corrective-action process; the first management review (ASR-MRM-001) has now been held and the internal audit programme (ASR-IAP-001) published |
 | Five Whys | 1. Why is the check-act cycle not operating? Because the cycles were scheduled to start after the build was complete. 2. Why after the build? Because the project ran Plan-Do first and deferred Check-Act. 3. Why was it deferrable? Because a single-person team sequenced the work and the cycles need artefacts to review. 4. Why did that leave no cycle at all? Because no standing governance calendar was ever set up, only the intent to run reviews. 5. Why was no calendar set up? Because the ISMS governance cycle (audit schedule, management-review cadence, CAPA) was never formalised as an owned, scheduled process. |
 | Root cause | Absence of a formalised, scheduled ISMS governance cycle with assigned ownership |
 | Corrective action | Establish the internal audit programme (annual full plus interim), define a management-review cadence and standing agenda, operate this register as the CAPA process, and set the measurable objectives and KPI/KRI inputs (Day 22) |
 | Owner | ISMS Project Lead |
-| Due | 2027-03-31 for the first management review and the audit schedule |
-| Verification | Minutes of the first management review, a published audit schedule, and CAPA entries progressing to Closed |
-| Status | Open |
+| Due | First cycle complete 2026-12-17 (programme published, first management review held); full closure targeted 2027-06-30 at the second cycle |
+| Verification | Minutes of the first management review (ASR-MRM-001) and a published audit schedule (ASR-IAP-001) now exist, and CAPA entries are progressing to Closed; full closure is confirmed when the second cycle (the 2027-06 interim audit and second management review) demonstrates the cycle recurs rather than runs once |
+| Status | In progress |
 
 ### CA-002 (NC-02, Minor): security awareness and training is not delivered or recorded
 

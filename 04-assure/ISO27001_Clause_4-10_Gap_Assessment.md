@@ -8,14 +8,14 @@
 | --- | --- |
 | Document title | ISO/IEC 27001:2022 Clause 4 to 10 Gap Assessment: JackieSoton Logistics Ltd |
 | Reference | ASR-GAP-001 |
-| Version | 1.0 |
+| Version | 1.1 |
 | Status | Approved for the simulated ISMS |
 | Classification | Internal |
 | Owner | ISMS Project Lead |
-| Date issued | 2026-12-16 |
+| Date issued | 2026-12-16 (v1.1 updated 2026-12-17: clauses 9.2 and 9.3 re-assessed after the first management review) |
 | Next review | 2027-12-16 (annual) or on significant change |
 | Standard | ISO/IEC 27001:2022, management-system clauses 4 to 10 |
-| Related documents | Statement_of_Applicability.md (ASR-SOA-001), the governance set (GOV-BC-001, GOV-OC-001, GOV-SC-001, GOV-IP-001, GOV-RM-001, GOV-RR-001, GOV-RTP-001, GOV-AR-001, GOV-TM-001), the policy suite (GOV-POL-001 to 008), the Layer B and C artefacts, NIST_CSF_2.0_Profile.md (ASR-CSF-001) |
+| Related documents | Statement_of_Applicability.md (ASR-SOA-001), Internal_Audit_Programme.md (ASR-IAP-001), Management_Review_Minutes.md (ASR-MRM-001), Mock_Internal_Audit_Report.md (ASR-AUD-001), Corrective_Action_Register.md (ASR-CAPA-001), the governance set (GOV-BC-001, GOV-OC-001, GOV-SC-001, GOV-IP-001, GOV-RM-001, GOV-RR-001, GOV-RTP-001, GOV-AR-001, GOV-TM-001), the policy suite (GOV-POL-001 to 008), the Layer B and C artefacts, NIST_CSF_2.0_Profile.md (ASR-CSF-001) |
 
 ## 1. Purpose and method
 
@@ -38,11 +38,11 @@ The Statement of Applicability covers Annex A. This assessment covers the other 
 | 6 Planning | 5 | 3 | 2 | 0 |
 | 7 Support | 5 | 1 | 3 | 1 |
 | 8 Operation | 3 | 1 | 2 | 0 |
-| 9 Performance evaluation | 3 | 0 | 1 | 2 |
+| 9 Performance evaluation | 3 | 0 | 3 | 0 |
 | 10 Improvement | 2 | 0 | 1 | 1 |
-| Total | 25 | 9 | 12 | 4 |
+| Total | 25 | 9 | 14 | 2 |
 
-The gaps cluster in clauses 9 and 10 (performance evaluation and improvement) and in clause 7.3 (awareness). This is the same finding the four control-mapping views reach from the other direction: the control foundation and the governance documentation are in place, but the operating cycles that make an ISMS repeatable (internal audit, management review, corrective action, awareness, and measured objectives) are only now being stood up in Layer D. Clauses 4 to 6 and 8, which are about establishing context, leadership, planning and running the controls, are largely met.
+The two remaining gaps are clause 7.3 (awareness) and clause 10.2 (the corrective-action process, now stood up in ASR-CAPA-001 and due to be re-rated once operating over a second cycle). The internal audit and management review cycles (9.2 and 9.3), rated Gap at version 1.0, have since run their first instance (ASR-AUD-001, ASR-MRM-001, ASR-IAP-001) and are now Partial: established and evidenced once, pending demonstration that the cadence recurs. This is the same finding the four control-mapping views reach from the other direction: the control foundation and the governance documentation are in place, and the operating cycles that make an ISMS repeatable are now being stood up and run for the first time in Layer D. Clauses 4 to 6 and 8, which are about establishing context, leadership, planning and running the controls, are largely met.
 
 ## 2. Clause 4: Context of the organization
 
@@ -94,8 +94,8 @@ The gaps cluster in clauses 9 and 10 (performance evaluation and improvement) an
 | Subclause | Requirement in brief | Rating | Current state, gap and action |
 | --- | --- | --- | --- |
 | 9.1 Monitoring, measurement, analysis and evaluation | Determine what to monitor and evaluate ISMS performance | Partial | Technical monitoring is strong (Sentinel, workbook, analytics rules); ISMS-level measurement is being built as the KPI/KRI dashboard (Day 22) |
-| 9.2 Internal audit | Conduct internal audits at planned intervals | Gap | No internal audit has yet been run; the mock internal audit (Day 20) is the first and will establish the programme |
-| 9.3 Management review | Top management reviews the ISMS at planned intervals | Gap | No management review has yet been held; a review cadence and agenda are to be established, supported by the Day 22 dashboard |
+| 9.2 Internal audit | Conduct internal audits at planned intervals | Partial | The first internal audit has been run (ASR-AUD-001) and the internal audit programme published (ASR-IAP-001), setting an annual full plus half-year interim cadence; rated Partial under this scale until the recurring cadence is demonstrated at the 2027-06 interim audit |
+| 9.3 Management review | Top management reviews the ISMS at planned intervals | Partial | The first management review has been held (ASR-MRM-001) with the full clause 9.3.2 inputs and 9.3.3 outputs, and a half-year interim plus annual cadence set; rated Partial under this scale until the cadence is demonstrated by the second review |
 
 ## 8. Clause 10: Improvement
 
@@ -106,7 +106,7 @@ The gaps cluster in clauses 9 and 10 (performance evaluation and improvement) an
 
 ## 9. Overall conclusion
 
-JackieSoton Logistics Ltd has established the structural and planning half of a certifiable ISMS. Clauses 4, 5, 6 and 8 are met or substantially met: context, interested parties and scope are documented, leadership and policy are in place, the risk assessment and treatment process is complete with a Statement of Applicability, and the treatment plan is implemented and evidenced. The outstanding work is the performance-evaluation and improvement machinery in clauses 9 and 10, together with awareness in clause 7.3. These are precisely the activities scheduled for the remaining Layer D days: the internal audit (9.2), the corrective-action process (10.2), and the measurement and management-review inputs (9.1, 9.3, 6.2) through the KPI/KRI dashboard. On present evidence the ISMS is not yet ready for a certification audit, but the gap is a defined and small set of operating cycles rather than missing controls or documentation.
+JackieSoton Logistics Ltd has established the structural and planning half of a certifiable ISMS. Clauses 4, 5, 6 and 8 are met or substantially met: context, interested parties and scope are documented, leadership and policy are in place, the risk assessment and treatment process is complete with a Statement of Applicability, and the treatment plan is implemented and evidenced. The performance-evaluation and improvement machinery in clauses 9 and 10 has now run its first cycle: the first internal audit (ASR-AUD-001), the published audit programme (ASR-IAP-001), the first management review (ASR-MRM-001) and the operating corrective-action register (ASR-CAPA-001). These clauses are therefore rated Partial rather than Gap, with the remaining step being to demonstrate the cadence recurs at the second cycle in 2027. The outstanding gaps are awareness (clause 7.3) and the corrective-action process operating over time (clause 10.2), together with the measurable objectives set at the first management review becoming established in practice. On present evidence the ISMS is not yet ready for a certification audit, because a certification auditor expects these cycles to have run more than once and to have closed findings, but the gap is a defined and small set of operating cycles maturing rather than missing controls or documentation.
 
 ## 10. Maintenance
 
