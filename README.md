@@ -4,6 +4,8 @@ A simulated blue-team and GRC engagement for a fictional UK logistics operator. 
 
 > Simulated learning project on fictional data. JackieSoton Logistics Ltd is a fictional company. The Microsoft environment is real and owned by the author, but all business facts are invented and every document is labelled as simulated. A mock internal audit is **not** ISO 27001 certification.
 
+**New to this repository?** Start with the [Reading Guide](READING_GUIDE.md). It gives a reading path for your role and time available, shows how the documents connect, and decodes the reference codes used throughout.
+
 ## What this project is
 
 The portfolio demonstrates end-to-end security capability by combining two things that are usually shown separately. The first is a working Microsoft defensive environment, including Entra ID identity hardening, CIS-benchmarked Windows endpoints, and detection engineering in Microsoft Defender XDR and Microsoft Sentinel. The second is the governance, risk and compliance system that sits around it, including a risk register, policies, incident and continuity response, and framework assurance. Because the environment is real, each control produces genuine evidence, such as before-and-after CIS-CAT scores, live Conditional Access policies and working KQL detections.
